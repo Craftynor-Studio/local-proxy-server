@@ -6,7 +6,25 @@ It forwards to public HTTP and HTTPS destinations, checks resolved addresses and
 
 ## Use
 
-Add the library to an Android project with API 26 or newer. Use it directly from source with `includeBuild("path/to/local-proxy-server")` in settings, or unpack the release Maven bundle and add its directory as a Maven repository. The dependency is `io.github.craftynor:local-proxy-server:0.1.0`. For source builds, set `ANDROID_HOME` or configure `sdk.dir` in the library's `local.properties`.
+Add the library to an Android project with API 26 or newer. Gradle can resolve the published AAR directly from GitHub Releases. Add this repository inside `dependencyResolutionManagement.repositories` in `settings.gradle.kts`:
+
+```kotlin
+ivy("https://github.com/Craftynor-Studio/local-proxy-server/releases/download") {
+    patternLayout { artifact("v[revision]/[module]-release.[ext]") }
+    metadataSources { artifact() }
+    content { includeModule("io.github.craftynor", "local-proxy-server") }
+}
+```
+
+Add the dependency in the Android module:
+
+```kotlin
+implementation("io.github.craftynor:local-proxy-server:0.1.1") {
+    artifact { type = "aar" }
+}
+```
+
+The release also includes a Maven bundle for offline builds. For standalone source builds, set `ANDROID_HOME` or configure `sdk.dir` in the library's `local.properties`.
 
 ```kotlin
 import io.github.craftynor.loopbackproxy.LoopbackProxy
@@ -42,3 +60,15 @@ cargo test --locked --manifest-path src/main/rust/Cargo.toml
 ```
 
 Use `gradlew.bat` on Windows. The AAR includes all four supported Android ABIs by default. For local development, limit the build with `-PproxyAbis=x86_64` or another supported ABI. The Maven repository is generated under `build/maven`.
+
+## Explicit upstream headers
+
+Version 0.1.1 advertises `Configuration.requestHeaders = "percent-json-v1"`. The host can include that capability in HTTP discovery. A consumer sends `X-Loopback-Request-Headers` (or its configured namespace) with `encodeURIComponent(JSON.stringify(headers))`. The server decodes and applies the string-valued headers after validating the existing outer Origin/token. This supports consumer-selected User-Agent, Origin and Referer without browser rewriting.
+
+Metadata is limited to 16 KiB and 64 fields. Cookie, Host, framing, proxy-control and other transport-only fields are rejected. Existing cookies, address checks, redirect handling and limits keep their established behavior. Hosts must advertise this capability only when using this updated library; the previously published 0.1.0 AAR does not decode it.
+
+## Tests and release
+
+Run commands from the repository root. Generic native tests live in `tests/native.rs`; `cargo test --locked --manifest-path src/main/rust/Cargo.toml` covers real loopback HTTP access checks, lifecycle, destination validation, transport-header stripping and encoded-header validation. These host tests do not establish Android WebView integration or a consumer download/resume flow. Record verification scope and results in `tests/results/`.
+
+Build all four ABIs with `./gradlew assembleRelease publishReleasePublicationToReleaseBundleRepository -PreleaseVersion=0.1.1`. Before tagging `v0.1.1`, review the diff, run tests, verify the repository owner author/committer, and build the release AAR. The tag workflow publishes the AAR and Maven bundle to GitHub Releases. Verify the downloaded release bytes and its ABI contents after publication. Consumer integration tests belong to each consumer; this library has no platform extractor or downloader.

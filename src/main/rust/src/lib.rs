@@ -42,6 +42,7 @@ const TOKEN_HEADER: &str = "x-loopback-proxy-token";
 struct Protocol {
     token: HeaderName,
     cookie_platform: HeaderName,
+    request_headers: HeaderName,
     error: HeaderName,
     upstream_url: HeaderName,
 }
@@ -59,6 +60,7 @@ impl Protocol {
         Ok(Self {
             token: header("proxy-token")?,
             cookie_platform: header("cookie-platform")?,
+            request_headers: header("request-headers")?,
             error: header("proxy-error")?,
             upstream_url: header("upstream-url")?,
         })
@@ -194,6 +196,7 @@ fn stripped(name: &str, protocol: &Protocol) -> bool {
         || name.starts_with("access-control-")
         || name == protocol.token.as_str()
         || name == protocol.cookie_platform.as_str()
+        || name == protocol.request_headers.as_str()
         || name == protocol.error.as_str()
         || name == protocol.upstream_url.as_str()
 }
@@ -212,6 +215,34 @@ fn clean_headers(headers: &HeaderMap, protocol: &Protocol) -> HeaderMap {
         }
     }
     clean
+}
+
+// Explicit upstream headers are data, distinct from the browser's HTTP Origin
+// used to authenticate access to this listener. Cookie authority remains separate.
+fn apply_request_headers(incoming: &HeaderMap, clean: &mut HeaderMap, protocol: &Protocol) -> Result<(), &'static str> {
+    let Some(encoded) = incoming.get(&protocol.request_headers) else { return Ok(()); };
+    let encoded = encoded.to_str().map_err(|_| "Invalid request headers")?;
+    if encoded.len() > 16384 || incoming.get_all(&protocol.request_headers).iter().count() != 1 {
+        return Err("Invalid request headers");
+    }
+    let envelope = reqwest::Url::parse(&format!("https://headers.invalid/?value={encoded}"))
+        .map_err(|_| "Invalid request headers")?;
+    let pairs: Vec<_> = envelope.query_pairs().collect();
+    if pairs.len() != 1 || pairs[0].0 != "value" { return Err("Invalid request headers"); }
+    let values: serde_json::Map<String, serde_json::Value> = serde_json::from_str(&pairs[0].1)
+        .map_err(|_| "Invalid request headers")?;
+    if values.len() > 64 { return Err("Invalid request headers"); }
+    for (name, value) in values {
+        let name = HeaderName::from_bytes(name.as_bytes()).map_err(|_| "Invalid request headers")?;
+        let value = value.as_str().ok_or("Invalid request headers")?;
+        let value = HeaderValue::from_str(value).map_err(|_| "Invalid request headers")?;
+        if (stripped(name.as_str(), protocol) && name != ORIGIN && name.as_str() != "referer") ||
+            name.as_str().starts_with("cf-") || name.as_str().starts_with("x-down-best-") {
+            return Err("Invalid request headers");
+        }
+        clean.insert(name, value);
+    }
+    Ok(())
 }
 fn body(text: impl Into<Bytes>) -> Body {
     Full::new(text.into())
@@ -380,6 +411,8 @@ async fn forward(
         return Err((StatusCode::BAD_REQUEST, "Invalid cookie platform"));
     }
     let mut headers = clean_headers(&parts.headers, &state.protocol);
+    apply_request_headers(&parts.headers, &mut headers, &state.protocol)
+        .map_err(|e| (StatusCode::BAD_REQUEST, e))?;
     let mut method = parts.method;
     if parts
         .headers
@@ -679,118 +712,5 @@ pub extern "system" fn Java_io_github_craftynor_loopbackproxy_LoopbackProxy_nati
 }
 
 #[cfg(test)]
-mod tests {
-    use super::*;
-    #[test]
-    fn blocks_private_reserved_and_mapped_addresses() {
-        for ip in [
-            "127.0.0.1",
-            "10.0.0.1",
-            "169.254.169.254",
-            "100.64.0.1",
-            "192.168.1.1",
-            "198.18.0.1",
-            "::1",
-            "::ffff:8.8.8.8",
-            "fc00::1",
-            "2001:db8::1",
-        ] {
-            assert!(!public(ip.parse().unwrap()), "{ip}");
-        }
-        for ip in ["8.8.8.8", "1.1.1.1", "2606:4700:4700::1111"] {
-            assert!(public(ip.parse().unwrap()));
-        }
-    }
-    #[test]
-    fn validates_urls_and_strips_transport_credentials() {
-        for url in [
-            "file:///secret",
-            "https://user:pass@example.com",
-            "http://127.1",
-            "http://[::1]/",
-            "http://localhost/",
-        ] {
-            assert!(destination(url).is_err(), "{url}");
-        }
-        let mut h = HeaderMap::new();
-        h.insert(CONNECTION, "x-secret".parse().unwrap());
-        h.insert("x-secret", "hidden".parse().unwrap());
-        h.insert(TOKEN_HEADER, "secret".parse().unwrap());
-        h.insert(COOKIE, "a=b".parse().unwrap());
-        h.insert(AUTHORIZATION, "Bearer api".parse().unwrap());
-        let h = clean_headers(&h, &Protocol::new("loopback").unwrap());
-        assert_eq!(h.len(), 1);
-        assert!(h.contains_key(AUTHORIZATION));
-    }
-    #[test]
-    fn lifecycle_binds_only_loopback_and_releases_port() {
-        let id = start(
-            "https://consumer.example".into(),
-            "a".repeat(64),
-            Protocol::new("loopback").unwrap(),
-            None,
-        )
-        .unwrap();
-        let port = servers().lock().unwrap()[&id].port;
-        assert!(std::net::TcpStream::connect((std::net::Ipv4Addr::LOCALHOST, port)).is_ok());
-        stop(id);
-        assert!(std::net::TcpStream::connect((std::net::Ipv4Addr::LOCALHOST, port)).is_err());
-    }
-    #[test]
-    fn real_http_checks_origin_authentication_preflight_and_request_limits() {
-        use std::io::{Read, Write};
-        let id = start(
-            "https://consumer.example".into(),
-            "a".repeat(64),
-            Protocol::new("loopback").unwrap(),
-            None,
-        )
-        .unwrap();
-        let port = servers().lock().unwrap()[&id].port;
-        let send = |method: &str, origin: &str, headers: &str, query: &str| {
-            let mut socket =
-                std::net::TcpStream::connect((std::net::Ipv4Addr::LOCALHOST, port)).unwrap();
-            socket
-                .set_read_timeout(Some(Duration::from_secs(5)))
-                .unwrap();
-            write!(socket, "{method} /fetch?url={query} HTTP/1.1\r\nHost: 127.0.0.1:{port}\r\nOrigin: {origin}\r\nConnection: close\r\n{headers}\r\n").unwrap();
-            let mut response = String::new();
-            socket.read_to_string(&mut response).unwrap();
-            response
-        };
-        let missing = send(
-            "GET",
-            "https://consumer.example",
-            "",
-            "https%3A%2F%2Fexample.com",
-        );
-        assert!(missing.starts_with("HTTP/1.1 401"), "{missing}");
-        assert!(missing.contains("access-control-allow-origin: https://consumer.example"));
-        let denied = send(
-            "GET",
-            "https://evil.example",
-            "",
-            "https%3A%2F%2Fexample.com",
-        );
-        assert!(denied.starts_with("HTTP/1.1 403"));
-        assert!(!denied.contains("access-control-allow-origin"));
-        let preflight = send("OPTIONS", "https://consumer.example", "Access-Control-Request-Method: POST\r\nAccess-Control-Request-Headers: x-loopback-proxy-token,content-type\r\n", "https%3A%2F%2Fexample.com");
-        assert!(preflight.starts_with("HTTP/1.1 204"), "{preflight}");
-        let auth = format!("{TOKEN_HEADER}: {}\r\n", "a".repeat(64));
-        assert!(send(
-            "GET",
-            "https://consumer.example",
-            &auth,
-            "http%3A%2F%2F127.0.0.1"
-        )
-        .starts_with("HTTP/1.1 403"));
-        assert!(send(
-            "POST",
-            "https://consumer.example",
-            &format!("{auth}Content-Length: 262145\r\n"),
-            "https%3A%2F%2Fexample.com"
-        )
-        .starts_with("HTTP/1.1 413"));
-        stop(id);
-    }
-}
+#[path = "../../../../tests/native.rs"]
+mod tests;

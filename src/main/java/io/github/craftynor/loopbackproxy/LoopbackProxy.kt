@@ -14,7 +14,8 @@ class LoopbackProxy(
     cookieProvider: CookieProvider? = null,
     headerNamespace: String = "loopback",
 ) : AutoCloseable {
-    data class Configuration(val endpoint: String, val token: String, val cookieAccess: Boolean)
+    data class Configuration(val endpoint: String, val token: String, val cookieAccess: Boolean,
+        val requestHeaders: String = "percent-json-v1")
 
     private val token = ByteArray(32).also { SecureRandom().nextBytes(it) }.joinToString("") { "%02x".format(it) }
     private val cookieAccess = cookieProvider != null
