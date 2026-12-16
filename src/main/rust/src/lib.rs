@@ -237,7 +237,7 @@ fn apply_request_headers(incoming: &HeaderMap, clean: &mut HeaderMap, protocol: 
         let value = value.as_str().ok_or("Invalid request headers")?;
         let value = HeaderValue::from_str(value).map_err(|_| "Invalid request headers")?;
         if (stripped(name.as_str(), protocol) && name != ORIGIN && name.as_str() != "referer") ||
-            name.as_str().starts_with("cf-") || name.as_str().starts_with("x-down-best-") {
+            name.as_str().starts_with("cf-") {
             return Err("Invalid request headers");
         }
         clean.insert(name, value);
