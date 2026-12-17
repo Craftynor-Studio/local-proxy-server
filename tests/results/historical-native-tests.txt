@@ -1,0 +1,10 @@
+
+running 5 tests
+test tests::blocks_private_reserved_and_mapped_addresses ... ok
+test tests::explicit_request_headers_preserve_client_choices_without_cookie_or_token_override ... ok
+test tests::lifecycle_binds_only_loopback_and_releases_port ... ok
+test tests::real_http_checks_origin_authentication_preflight_and_request_limits ... ok
+test tests::validates_urls_and_strips_transport_credentials ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.09s
+

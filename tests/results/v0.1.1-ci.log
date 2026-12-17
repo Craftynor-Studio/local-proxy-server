@@ -1,0 +1,1454 @@
+build	Set up job	﻿2026-12-16T09:51:27.8189318Z Current runner version: '2.338.2'
+build	Set up job	2026-12-16T09:51:27.8227236Z ##[group]Runner Image Provisioner
+build	Set up job	2026-12-16T09:51:27.8227895Z Hosted Compute Agent
+build	Set up job	2026-12-16T09:51:27.8228334Z Version: 20261111.635
+build	Set up job	2026-12-16T09:51:27.8228748Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-12-16T09:51:27.8229337Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-12-16T09:51:27.8229750Z Worker ID: {3b8caa81-b8fb-4f10-a5a8-69e9052aa746}
+build	Set up job	2026-12-16T09:51:27.8230161Z Region: westus
+build	Set up job	2026-12-16T09:51:27.8230536Z Cloud: Azure
+build	Set up job	2026-12-16T09:51:27.8230869Z ##[endgroup]
+build	Set up job	2026-12-16T09:51:27.8231758Z ##[group]Operating System
+build	Set up job	2026-12-16T09:51:27.8232140Z Ubuntu
+build	Set up job	2026-12-16T09:51:27.8232470Z 26.04.1
+build	Set up job	2026-12-16T09:51:27.8232865Z LTS
+build	Set up job	2026-12-16T09:51:27.8233208Z ##[endgroup]
+build	Set up job	2026-12-16T09:51:27.8233571Z ##[group]Runner Image
+build	Set up job	2026-12-16T09:51:27.8234231Z Image: ubuntu-26.04
+build	Set up job	2026-12-16T09:51:27.8234574Z Version: 20261129.15.1
+build	Set up job	2026-12-16T09:51:27.8235226Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-12-16T09:51:27.8236694Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+build	Set up job	2026-12-16T09:51:27.8237278Z ##[endgroup]
+build	Set up job	2026-12-16T09:51:27.8238026Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-12-16T09:51:27.8239594Z Contents: read
+build	Set up job	2026-12-16T09:51:27.8240025Z Metadata: read
+build	Set up job	2026-12-16T09:51:27.8240425Z ##[endgroup]
+build	Set up job	2026-12-16T09:51:27.8241843Z Secret source: Actions
+build	Set up job	2026-12-16T09:51:27.8242460Z Cache mode: write
+build	Set up job	2026-12-16T09:51:27.8243063Z Prepare workflow directory
+build	Set up job	2026-12-16T09:51:27.8464156Z Prepare all required actions
+build	Set up job	2026-12-16T09:51:27.8498010Z Getting action download info
+build	Set up job	2026-12-16T09:51:28.3711360Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-12-16T09:51:28.4373409Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+build	Set up job	2026-12-16T09:51:28.8701978Z Download action repository 'android-actions/setup-android@v3' (SHA:9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407)
+build	Set up job	2026-12-16T09:51:29.1020386Z Download action repository 'gradle/actions@v4' (SHA:ed408507eac070d1f99cc633dbcf757c94c7933a)
+build	Set up job	2026-12-16T09:51:30.1687151Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+build	Set up job	2026-12-16T09:51:30.3311304Z Complete job name: build
+build	Run actions/checkout@v4	﻿2026-12-16T09:51:30.3838466Z ##[group]Run actions/checkout@v4
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3838858Z with:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3839193Z   repository: Craftynor-Studio/local-proxy-server
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3840843Z   token: ***
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3841088Z   ssh-strict: true
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3900357Z   ssh-user: git
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3900739Z   persist-credentials: true
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3900981Z   clean: true
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3901208Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3901518Z   fetch-depth: 1
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3901793Z   fetch-tags: false
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3902075Z   show-progress: true
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3902353Z   lfs: false
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3902565Z   submodules: false
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3902817Z   set-safe-directory: true
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3903077Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@v4	2026-12-16T09:51:30.3904209Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5796270Z Syncing repository: Craftynor-Studio/local-proxy-server
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5797302Z ##[group]Getting Git version info
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5797599Z Working directory is '/home/runner/work/local-proxy-server/local-proxy-server'
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5798300Z [command]/usr/bin/git version
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5805863Z git version 2.56.1
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5818809Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5829088Z Temporarily overriding HOME='/home/runner/work/_temp/33fb7224-0b5c-4450-a0d0-0493f8a295f6' before making global git config changes
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5829932Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5833778Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/local-proxy-server/local-proxy-server
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5887260Z Deleting the contents of '/home/runner/work/local-proxy-server/local-proxy-server'
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5889298Z ##[group]Initializing the repository
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5892762Z [command]/usr/bin/git init /home/runner/work/local-proxy-server/local-proxy-server
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5967075Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5967796Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5968102Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5968343Z hint: call:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5968853Z hint:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5969079Z hint: 	git config --global init.defaultBranch <name>
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5969287Z hint:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5969479Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5969780Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5970018Z hint:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5970177Z hint: 	git branch -m <name>
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5970339Z hint:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5970542Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5978255Z Initialized empty Git repository in /home/runner/work/local-proxy-server/local-proxy-server/.git/
+build	Run actions/checkout@v4	2026-12-16T09:51:30.5988143Z [command]/usr/bin/git remote add origin https://github.com/Craftynor-Studio/local-proxy-server
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6039925Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6043224Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6043629Z [command]/usr/bin/git config --local gc.auto 0
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6076870Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6077293Z ##[group]Setting up auth
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6084374Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6118050Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6469454Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6503299Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6761178Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@v4	2026-12-16T09:51:30.6792510Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Run actions/checkout@v4	2026-12-16T09:51:30.7028298Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Run actions/checkout@v4	2026-12-16T09:51:30.7068145Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:30.7068568Z ##[group]Fetching the repository
+build	Run actions/checkout@v4	2026-12-16T09:51:30.7075010Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b0853c24fdfc3036a5e61c4b5f146075393113c3:refs/remotes/origin/main
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0675070Z From https://github.com/Craftynor-Studio/local-proxy-server
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0675570Z  * [new ref]         b0853c24fdfc3036a5e61c4b5f146075393113c3 -> origin/main
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0678784Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0679198Z ##[group]Determining the checkout info
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0680851Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0685355Z [command]/usr/bin/git sparse-checkout disable
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0765671Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0791413Z ##[group]Checking out the ref
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0795127Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0869029Z Switched to a new branch 'main'
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0872935Z branch 'main' set up to track 'origin/main'.
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0877259Z ##[endgroup]
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0910440Z [command]/usr/bin/git log -1 --format=%H
+build	Run actions/checkout@v4	2026-12-16T09:51:31.0931007Z b0853c24fdfc3036a5e61c4b5f146075393113c3
+build	Run actions/setup-java@v4	﻿2026-12-16T09:51:31.1140511Z ##[group]Run actions/setup-java@v4
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1140715Z with:
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1140831Z   distribution: temurin
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1140961Z   java-version: 17
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141084Z   java-package: jdk
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141201Z   check-latest: false
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141321Z   server-id: github
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141447Z   server-username: GITHUB_ACTOR
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141593Z   server-password: GITHUB_TOKEN
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141738Z   overwrite-settings: true
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1141871Z   job-status: success
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1143241Z   token: ***
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.1143356Z ##[endgroup]
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2321865Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2326731Z ##[group]Installed distributions
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2344555Z Resolved Java 17.0.21+2 from tool-cache
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2344869Z Setting Java 17.0.21+2 as the default
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2351073Z (node:2105) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2351669Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2353509Z Creating toolchains.xml for JDK version 17 from temurin
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2413989Z Writing to /home/runner/.m2/toolchains.xml
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2414603Z 
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2414929Z Java configuration:
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2415201Z   Distribution: temurin
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2415413Z   Version: 17.0.21+2
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2415705Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2415987Z 
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2416326Z ##[endgroup]
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2441324Z Creating settings.xml with server-id: github
+build	Run actions/setup-java@v4	2026-12-16T09:51:31.2441652Z Writing to /home/runner/.m2/settings.xml
+build	Run android-actions/setup-android@v3	﻿2026-12-16T09:51:31.2559497Z ##[group]Run android-actions/setup-android@v3
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2559834Z with:
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2560047Z   packages: platforms;android-36 ndk;27.0.12077973
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2560345Z   log-accepted-android-sdk-licenses: false
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2560612Z   cmdline-tools-version: 12266719
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2560861Z   accept-android-sdk-licenses: true
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2561090Z env:
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2561354Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2561791Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.2562127Z ##[endgroup]
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3165051Z Found preinstalled sdkmanager in /usr/local/lib/android/sdk/cmdline-tools/latest with following source.properties:
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3165753Z Pkg.Revision=20.0
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3166058Z Pkg.Path=cmdline-tools;20.0
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3166324Z Pkg.Desc=Android SDK Command-line Tools
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3166497Z 
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3166620Z Wrong version in preinstalled sdkmanager
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:31.3167249Z Downloading commandline tools from https://dl.google.com/android/repository/commandlinetools-linux-12266719_latest.zip
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:32.0038200Z [command]/usr/bin/unzip -o -q /home/runner/work/_temp/174b7beb-0a54-4dec-a02f-31faac7daa2a
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:32.4821832Z Accepting Android SDK licenses
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.0618650Z [command]/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager platforms;android-36
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.5977024Z Loading package information...                                                  
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.6658406Z Loading local repository...                                                     
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.6659055Z [                                       ] 3% Loading local repository...        
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.6738940Z [                                       ] 3% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.8678488Z [=                                      ] 3% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.9157866Z [=                                      ] 4% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:34.9547314Z [=                                      ] 5% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.0076568Z [==                                     ] 5% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.0764171Z [==                                     ] 6% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1278408Z [==                                     ] 7% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1340230Z [==                                     ] 7% Computing updates...               
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1380676Z [===                                    ] 8% Computing updates...               
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1425119Z [===                                    ] 10% Computing updates...              
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1431093Z [=======================================] 100% Computing updates...             
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1431755Z 
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.1734143Z [command]/usr/local/lib/android/sdk/cmdline-tools/16.0/bin/sdkmanager ndk;27.0.12077973
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.7048913Z Loading package information...                                                  
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.7749162Z Loading local repository...                                                     
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.7750673Z [                                       ] 3% Loading local repository...        
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.7819814Z [                                       ] 3% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:35.9485626Z [=                                      ] 3% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.0127303Z [=                                      ] 4% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.0277630Z [=                                      ] 5% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.0592310Z [==                                     ] 5% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.0938632Z [==                                     ] 6% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.1431267Z [==                                     ] 7% Fetch remote repository...         
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.1439212Z [==                                     ] 7% Computing updates...               
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.1538263Z [===                                    ] 8% Computing updates...               
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.1624858Z [===                                    ] 10% Computing updates...              
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.3785075Z [===                                    ] 10% Installing NDK (Side by side) 27.0
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.4725407Z [===                                    ] 10% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.5325808Z [====                                   ] 10% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.6514685Z [====                                   ] 11% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.7861779Z [====                                   ] 12% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.8906107Z [=====                                  ] 13% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:36.9865606Z [=====                                  ] 14% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.0574332Z [=====                                  ] 15% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.1175627Z [======                                 ] 15% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.2322982Z [======                                 ] 16% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.3585266Z [======                                 ] 17% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.4552981Z [=======                                ] 18% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.5793587Z [=======                                ] 19% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.6316278Z [=======                                ] 20% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.6774456Z [========                               ] 20% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.7925492Z [========                               ] 21% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.8838114Z [========                               ] 22% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:37.9929698Z [=========                              ] 23% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.1032018Z [=========                              ] 24% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.1492046Z [=========                              ] 25% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.1875025Z [==========                             ] 25% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.2999112Z [==========                             ] 26% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.3927817Z [==========                             ] 27% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.4994853Z [===========                            ] 28% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.5908207Z [===========                            ] 29% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.6369982Z [===========                            ] 30% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.7035196Z [============                           ] 30% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.7974242Z [============                           ] 31% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.8960216Z [============                           ] 32% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:38.8962307Z [============                           ] 33% Downloading android-ndk-r27-linux.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.1215329Z [============                           ] 33% Unzipping...                      
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.1235087Z [============                           ] 33% Unzipping... android-ndk-r27/     
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.1265963Z [============                           ] 33% Unzipping... android-ndk-r27/READM
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.1284431Z [=============                          ] 33% Unzipping... android-ndk-r27/READM
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.1334346Z [=============                          ] 33% Unzipping... android-ndk-r27/meta/
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.2190510Z [=============                          ] 33% Unzipping... android-ndk-r27/shade
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.2194347Z [=============                          ] 33% Unzipping... android-ndk-r27/ndk-l
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.2203205Z [=============                          ] 33% Unzipping... android-ndk-r27/wrap.
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.2214807Z [=============                          ] 33% Unzipping... android-ndk-r27/ndk-w
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:39.4766727Z [=============                          ] 33% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:40.2646294Z [=============                          ] 34% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:40.4495245Z [=============                          ] 35% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:40.5498323Z [==============                         ] 35% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:41.8483502Z [==============                         ] 36% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:42.4272803Z [==============                         ] 37% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:43.0595346Z [===============                        ] 38% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:43.6486395Z [===============                        ] 39% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:43.9021918Z [===============                        ] 40% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:44.2663312Z [================                       ] 40% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:44.9624975Z [================                       ] 41% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:45.8086558Z [================                       ] 42% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:46.6216731Z [=================                      ] 43% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:47.3208594Z [=================                      ] 44% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:47.8462198Z [=================                      ] 45% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:47.9882733Z [==================                     ] 45% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:48.4922839Z [==================                     ] 46% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:49.2762946Z [==================                     ] 47% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:49.8052307Z [===================                    ] 48% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:50.3149162Z [===================                    ] 49% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:50.4601992Z [===================                    ] 50% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:50.6158248Z [====================                   ] 50% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:51.6931389Z [====================                   ] 51% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:52.1146848Z [====================                   ] 52% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:52.9129514Z [=====================                  ] 53% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.2030233Z [=====================                  ] 54% Unzipping... android-ndk-r27/toolc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.2961068Z [=====================                  ] 54% Unzipping... android-ndk-r27/build
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5022295Z [=====================                  ] 54% Unzipping... android-ndk-r27/sourc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5036590Z [=====================                  ] 54% Unzipping... android-ndk-r27/NOTIC
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5038104Z [=====================                  ] 54% Unzipping... android-ndk-r27/ndk-g
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5047747Z [=====================                  ] 54% Unzipping... android-ndk-r27/NOTIC
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5067142Z [=====================                  ] 54% Unzipping... android-ndk-r27/pytho
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5370732Z [=====================                  ] 54% Unzipping... android-ndk-r27/prebu
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5371165Z [=====================                  ] 54% Unzipping... android-ndk-r27/ndk-s
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5371374Z [=====================                  ] 54% Unzipping... android-ndk-r27/ndk-b
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5371641Z [=====================                  ] 54% Unzipping... android-ndk-r27/sourc
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.5915857Z [=====================                  ] 54% Unzipping... android-ndk-r27/simpl
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.7019729Z [=====================                  ] 55% Unzipping... android-ndk-r27/simpl
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.8192760Z [=====================                  ] 55% Unzipping... android-ndk-r27/CHANG
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.8193648Z [=======================================] 100% Unzipping... android-ndk-r27/CHAN
+build	Run android-actions/setup-android@v3	2026-12-16T09:51:53.9114269Z 
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	﻿2026-12-16T09:51:53.9919230Z ##[group]Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9919932Z ^[[36;1mrustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android^[[0m
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9973195Z shell: /usr/bin/bash -e {0}
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9973353Z env:
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9973530Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9973951Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9974173Z   ANDROID_HOME: /usr/local/lib/android/sdk
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9974342Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:53.9974502Z ##[endgroup]
+build	Run rustup target add armv7-linux-androideabi aarch64-linux-android i686-linux-android x86_64-linux-android	2026-12-16T09:51:54.0747817Z info: downloading 4 components
+build	Run cargo install cargo-ndk --locked	﻿2026-12-16T09:52:00.3039126Z ##[group]Run cargo install cargo-ndk --locked
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3039362Z ^[[36;1mcargo install cargo-ndk --locked^[[0m
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3066444Z shell: /usr/bin/bash -e {0}
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3066583Z env:
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3066751Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3067011Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3067231Z   ANDROID_HOME: /usr/local/lib/android/sdk
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3067392Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.3067546Z ##[endgroup]
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.4242783Z     Updating crates.io index
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.4611317Z  Downloading crates ...
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.5148225Z   Downloaded cargo-ndk v4.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.5329409Z   Installing cargo-ndk v4.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.5346516Z     Updating crates.io index
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7130895Z     Updating crates.io index
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7641434Z  Downloading crates ...
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7820546Z   Downloaded anstyle-query v1.1.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7857991Z   Downloaded anstream v0.6.20
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7873898Z   Downloaded anstyle v1.0.11
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7883605Z   Downloaded anyhow v1.0.98
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7913140Z   Downloaded autocfg v1.5.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7929094Z   Downloaded filetime v0.2.25
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7946776Z   Downloaded percent-encoding v2.3.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7951151Z   Downloaded strsim v0.11.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7959298Z   Downloaded anstyle-parse v0.2.7
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7969637Z   Downloaded quote v1.0.40
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.7986425Z   Downloaded toml_parser v1.0.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8000965Z   Downloaded serde_derive v1.0.219
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8016793Z   Downloaded icu_normalizer v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8041301Z   Downloaded icu_properties v2.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8060248Z   Downloaded url v2.5.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8079260Z   Downloaded winnow v0.7.12
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8144020Z   Downloaded idna v1.0.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8166795Z   Downloaded icu_provider v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8182925Z   Downloaded colorchoice v1.0.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8189164Z   Downloaded cargo-platform v0.2.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8198717Z   Downloaded clap_lex v0.7.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8206226Z   Downloaded equivalent v1.0.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8212632Z   Downloaded is-terminal v0.4.16
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8218280Z   Downloaded erased-serde v0.4.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8233383Z   Downloaded hashbrown v0.15.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8280914Z   Downloaded idna_adapter v1.2.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8296669Z   Downloaded pathos v0.3.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8332242Z   Downloaded potential_utf v0.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8343309Z   Downloaded eieio v1.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8347802Z   Downloaded serde-value v0.7.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8353843Z   Downloaded serde_spanned v0.6.9
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8360619Z   Downloaded zerofrom-derive v0.1.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8366554Z   Downloaded cfg-if v1.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8374325Z   Downloaded ordered-float v2.10.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8382531Z   Downloaded serde_spanned v1.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8389751Z   Downloaded thiserror v1.0.69
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8425763Z   Downloaded toml_datetime v0.7.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8433567Z   Downloaded utf8_iter v1.0.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8439930Z   Downloaded pct-str v1.2.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8448541Z   Downloaded toml_datetime v0.6.11
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8455397Z   Downloaded typeid v1.0.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8462857Z   Downloaded version_check v0.9.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8470589Z   Downloaded heck v0.5.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8478346Z   Downloaded toml_write v0.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8486326Z   Downloaded dunce v1.0.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8491651Z   Downloaded is_terminal_polyfill v1.70.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8497288Z   Downloaded stable_deref_trait v1.2.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8502275Z   Downloaded utf8-decode v1.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8509011Z   Downloaded zerofrom v0.1.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8514327Z   Downloaded form_urlencoded v1.2.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8518878Z   Downloaded itoa v1.0.15
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8527377Z   Downloaded os_str_bytes v2.4.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8537891Z   Downloaded unicode-xid v0.2.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8545788Z   Downloaded toml_writer v1.0.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8554098Z   Downloaded utf8parse v0.2.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8559922Z   Downloaded yoke-derive v0.8.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8565801Z   Downloaded writeable v0.6.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8577178Z   Downloaded thiserror-impl v2.0.12
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8586217Z   Downloaded cargo-util-schemas v0.8.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8598229Z   Downloaded displaydoc v0.2.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8617435Z   Downloaded yoke v0.8.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8627768Z   Downloaded semver v1.0.26
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8644899Z   Downloaded termcolor v1.4.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8652541Z   Downloaded tinystr v0.8.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8665004Z   Downloaded cargo_metadata v0.21.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8676915Z   Downloaded synstructure v0.13.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8683058Z   Downloaded zerovec-derive v0.11.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8691992Z   Downloaded log v0.4.27
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8706501Z   Downloaded camino v1.1.10
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8718783Z   Downloaded num-traits v0.2.19
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8735452Z   Downloaded ryu v1.0.20
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8755384Z   Downloaded thiserror-impl v1.0.69
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8763467Z   Downloaded iref v1.4.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8779346Z   Downloaded litemap v0.8.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8793368Z   Downloaded serde v1.0.219
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8812938Z   Downloaded toml_edit v0.22.27
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8841051Z   Downloaded clap_derive v4.5.41
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8854998Z   Downloaded clap v4.5.42
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8916941Z   Downloaded once_cell v1.21.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8933195Z   Downloaded serde-untagged v0.1.7
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8943491Z   Downloaded smallvec v1.15.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8957173Z   Downloaded thiserror v2.0.12
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.8998619Z   Downloaded toml v0.8.23
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9016501Z   Downloaded unicode-ident v1.0.18
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9034514Z   Downloaded proc-macro2 v1.0.95
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9050982Z   Downloaded indexmap v2.10.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9077656Z   Downloaded toml v0.9.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9103577Z   Downloaded zerotrie v0.2.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9127151Z   Downloaded icu_locale_core v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9172587Z   Downloaded icu_collections v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9213234Z   Downloaded icu_normalizer_data v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9227036Z   Downloaded memchr v2.7.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9262019Z   Downloaded icu_properties_data v2.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9326063Z   Downloaded zerovec v0.11.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9361124Z   Downloaded serde_json v1.0.142
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9408082Z   Downloaded clap_builder v4.5.42
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9449066Z   Downloaded syn v2.0.104
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:00.9520990Z   Downloaded libc v0.2.174
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.0082413Z    Compiling proc-macro2 v1.0.95
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.0082883Z    Compiling unicode-ident v1.0.18
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.0083178Z    Compiling serde v1.0.219
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.0083437Z    Compiling stable_deref_trait v1.2.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.1183466Z    Compiling litemap v0.8.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.1451186Z    Compiling writeable v0.6.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.2682502Z    Compiling icu_normalizer_data v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.3171638Z    Compiling icu_properties_data v2.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.3329290Z    Compiling smallvec v1.15.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.3914281Z    Compiling autocfg v1.5.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.5354991Z    Compiling winnow v0.7.12
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.5825443Z    Compiling typeid v1.0.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.6148723Z    Compiling quote v1.0.40
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.6895112Z    Compiling num-traits v0.2.19
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.7570407Z    Compiling syn v2.0.104
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.7969091Z    Compiling libc v0.2.174
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.8394954Z    Compiling equivalent v1.0.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.8720615Z    Compiling hashbrown v0.15.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:01.9459027Z    Compiling percent-encoding v2.3.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:02.3495042Z    Compiling indexmap v2.10.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:02.7160361Z    Compiling utf8_iter v1.0.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:02.7931614Z    Compiling toml_write v0.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:02.8895083Z    Compiling thiserror v2.0.12
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:02.9142365Z    Compiling semver v1.0.26
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.0105284Z    Compiling utf8parse v0.2.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.0435403Z    Compiling anstyle-parse v0.2.7
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.0545469Z    Compiling ordered-float v2.10.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.1685490Z    Compiling form_urlencoded v1.2.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.2195573Z    Compiling colorchoice v1.0.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.2604793Z    Compiling thiserror v1.0.69
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.3184976Z    Compiling utf8-decode v1.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.3735730Z    Compiling is_terminal_polyfill v1.70.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.3785207Z    Compiling camino v1.1.10
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.4154223Z    Compiling anstyle v1.0.11
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.5041821Z    Compiling serde_json v1.0.142
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.5334234Z    Compiling anstyle-query v1.1.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.5740804Z    Compiling anstream v0.6.20
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.5948985Z    Compiling pct-str v1.2.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.6245044Z    Compiling clap_lex v0.7.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.7728778Z    Compiling memchr v2.7.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.8394953Z    Compiling unicode-xid v0.2.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.8857304Z    Compiling anyhow v1.0.98
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:03.8965241Z    Compiling strsim v0.11.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.0075020Z    Compiling ryu v1.0.20
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.1940931Z    Compiling synstructure v0.13.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.5145046Z    Compiling heck v0.5.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.5449239Z    Compiling itoa v1.0.15
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.6066612Z    Compiling clap_builder v4.5.42
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.6235834Z    Compiling iref v1.4.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:04.6635058Z    Compiling toml_parser v1.0.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:05.0196842Z    Compiling once_cell v1.21.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:05.1605106Z    Compiling serde_derive v1.0.219
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:05.1656975Z    Compiling zerofrom-derive v0.1.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:05.7534932Z    Compiling yoke-derive v0.8.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:05.9685078Z    Compiling zerofrom v0.1.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:06.0365055Z    Compiling zerovec-derive v0.11.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:06.3124859Z    Compiling yoke v0.8.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:06.4231980Z    Compiling displaydoc v0.2.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:06.6516162Z    Compiling zerovec v0.11.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:06.7565038Z    Compiling zerotrie v0.2.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:07.0493393Z    Compiling thiserror-impl v2.0.12
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:07.5023014Z    Compiling tinystr v0.8.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:07.6286430Z    Compiling icu_locale_core v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:07.7995223Z    Compiling potential_utf v0.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:07.8745068Z    Compiling icu_collections v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:08.3565026Z    Compiling icu_provider v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:08.6083579Z    Compiling icu_properties v2.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:09.2995219Z    Compiling icu_normalizer v2.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:09.5007231Z    Compiling serde_spanned v0.6.9
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:09.5596845Z    Compiling idna_adapter v1.2.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:09.6184944Z    Compiling toml_datetime v0.6.11
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:09.8015080Z    Compiling toml_edit v0.22.27
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:09.8735034Z    Compiling idna v1.0.3
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:10.2454844Z    Compiling erased-serde v0.4.6
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:10.6638836Z    Compiling serde-untagged v0.1.7
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:10.8875050Z    Compiling url v2.5.4
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:11.5055219Z    Compiling toml v0.8.23
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:13.1394989Z    Compiling serde-value v0.7.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:13.1945306Z    Compiling thiserror-impl v1.0.69
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:13.5606648Z    Compiling cargo-util-schemas v0.8.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:13.5920273Z    Compiling cargo-platform v0.2.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:13.9425487Z    Compiling serde_spanned v1.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:14.0058086Z    Compiling toml_datetime v0.7.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:14.3018047Z    Compiling clap_derive v4.5.41
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.4525027Z    Compiling toml_writer v1.0.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.5902959Z    Compiling cfg-if v1.0.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.6109164Z    Compiling eieio v1.0.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.6279438Z    Compiling cargo-ndk v4.1.2
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.6959867Z    Compiling os_str_bytes v2.4.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.7029336Z    Compiling log v0.4.27
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.7693113Z    Compiling filetime v0.2.25
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.8735527Z    Compiling pathos v0.3.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:15.8924646Z    Compiling toml v0.9.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:16.1974959Z    Compiling clap v4.5.42
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:16.2314961Z    Compiling cargo_metadata v0.21.0
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:16.7194911Z    Compiling is-terminal v0.4.16
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:16.7589533Z    Compiling dunce v1.0.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:16.8010696Z    Compiling version_check v0.9.5
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:17.1149243Z    Compiling termcolor v1.4.1
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:20.8620122Z     Finished `release` profile [optimized] target(s) in 20.53s
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:20.8692455Z   Installing /home/runner/.cargo/bin/cargo-ndk
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:20.8695084Z   Installing /home/runner/.cargo/bin/cargo-ndk-env
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:20.8697122Z   Installing /home/runner/.cargo/bin/cargo-ndk-runner
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:20.8697348Z   Installing /home/runner/.cargo/bin/cargo-ndk-test
+build	Run cargo install cargo-ndk --locked	2026-12-16T09:52:20.8706368Z    Installed package `cargo-ndk v4.1.2` (executables `cargo-ndk`, `cargo-ndk-env`, `cargo-ndk-runner`, `cargo-ndk-test`)
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	﻿2026-12-16T09:52:20.9227813Z ##[group]Run cargo test --locked --manifest-path src/main/rust/Cargo.toml
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9228122Z ^[[36;1mcargo test --locked --manifest-path src/main/rust/Cargo.toml^[[0m
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9257097Z shell: /usr/bin/bash -e {0}
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9257247Z env:
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9257420Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9257673Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9257889Z   ANDROID_HOME: /usr/local/lib/android/sdk
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9258049Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9258203Z ##[endgroup]
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:20.9601042Z     Updating crates.io index
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.1212235Z  Downloading crates ...
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2018391Z   Downloaded cfg_aliases v0.2.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2027392Z   Downloaded equivalent v1.0.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2035066Z   Downloaded atomic-waker v1.1.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2055031Z   Downloaded displaydoc v0.2.7
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2069768Z   Downloaded base64 v0.22.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2097767Z   Downloaded base64 v0.23.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2126400Z   Downloaded bitflags v2.13.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2161234Z   Downloaded bytes v1.12.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2187443Z   Downloaded tower-layer v0.3.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2195853Z   Downloaded yoke-derive v0.8.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2204739Z   Downloaded zerofrom-derive v0.1.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2213028Z   Downloaded tower-service v0.3.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2219690Z   Downloaded try-lock v0.2.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2226614Z   Downloaded untrusted v0.9.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2238918Z   Downloaded want v0.3.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2245675Z   Downloaded zerofrom v0.1.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2252549Z   Downloaded walkdir v2.5.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2267359Z   Downloaded zeroize v1.9.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2280255Z   Downloaded zmij v1.0.23
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2294372Z   Downloaded zerovec-derive v0.11.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2306612Z   Downloaded tracing-core v0.1.36
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2326233Z   Downloaded unicode-ident v1.0.26
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2346731Z   Downloaded writeable v0.6.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2360843Z   Downloaded yoke v0.8.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2372883Z   Downloaded zerotrie v0.2.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2400927Z   Downloaded tower v0.5.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2469596Z   Downloaded url v2.5.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2487169Z   Downloaded zerovec v0.11.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2528036Z   Downloaded tower-http v0.6.11
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2593484Z   Downloaded tracing v0.1.44
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2711197Z   Downloaded webpki-roots v1.0.11
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2732604Z   Downloaded futures-sink v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2737972Z   Downloaded futures-core v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2746674Z   Downloaded futures-task v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2754454Z   Downloaded http v1.5.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2778840Z   Downloaded hyper-util v0.1.21
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2821657Z   Downloaded futures-util v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2909371Z   Downloaded hashbrown v0.17.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2946089Z   Downloaded jni-sys v0.4.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2952543Z   Downloaded mio v1.2.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.2992485Z   Downloaded h2 v0.4.20
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3037712Z   Downloaded rand v0.10.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3062563Z   Downloaded itoa v1.0.18
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3071909Z   Downloaded rustc-hash v2.1.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3080195Z   Downloaded futures-macro v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3086827Z   Downloaded getrandom v0.2.17
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3105672Z   Downloaded serde_urlencoded v0.7.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3116513Z   Downloaded httpdate v1.0.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3124133Z   Downloaded jni-sys v0.3.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3130504Z   Downloaded hyper-rustls v0.27.10
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3139768Z   Downloaded shlex v2.0.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3148302Z   Downloaded tokio-rustls v0.26.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3158701Z   Downloaded futures-io v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3164098Z   Downloaded idna_adapter v1.2.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3169715Z   Downloaded rustls-pki-types v1.15.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3186265Z   Downloaded stable_deref_trait v1.2.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3191811Z   Downloaded sync_wrapper v1.0.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3196702Z   Downloaded form_urlencoded v1.2.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3201506Z   Downloaded cesu8 v1.1.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3206704Z   Downloaded tokio-macros v2.7.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3213471Z   Downloaded jni-sys-macros v0.4.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3217663Z   Downloaded lru-slab v0.1.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3222699Z   Downloaded once_cell v1.21.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3238519Z   Downloaded percent-encoding v2.3.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3246641Z   Downloaded potential_utf v0.1.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3253175Z   Downloaded rand_pcg v0.10.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3262361Z   Downloaded thiserror v2.0.21
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3304051Z   Downloaded cfg-if v1.0.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3312184Z   Downloaded find-msvc-tools v0.1.15
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3322600Z   Downloaded fnv v1.0.7
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3330715Z   Downloaded http-body v1.1.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3337178Z   Downloaded http-body-util v0.1.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3349410Z   Downloaded icu_properties v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3370065Z   Downloaded log v0.4.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3386223Z   Downloaded pin-project-lite v0.2.17
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3424086Z   Downloaded rand_core v0.10.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3434399Z   Downloaded same-file v1.0.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3442868Z   Downloaded subtle v2.6.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3450263Z   Downloaded synstructure v0.14.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3456606Z   Downloaded tinystr v0.8.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3469849Z   Downloaded icu_locale_core v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3515297Z   Downloaded quinn-udp v0.5.16
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3526626Z   Downloaded quote v1.0.47
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3543976Z   Downloaded ryu v1.0.23
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3564886Z   Downloaded serde_core v1.0.229
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3582511Z   Downloaded slab v0.4.12
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3590722Z   Downloaded chacha20 v0.10.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3606003Z   Downloaded cpufeatures v0.3.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3615251Z   Downloaded futures-channel v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3627348Z   Downloaded httparse v1.10.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3643390Z   Downloaded ipnet v2.12.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3654075Z   Downloaded litemap v0.8.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3668849Z   Downloaded memchr v2.8.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3704605Z   Downloaded smallvec v1.16.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3713014Z   Downloaded thiserror-impl v2.0.21
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3722262Z   Downloaded tinyvec v1.13.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3744447Z   Downloaded getrandom v0.4.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3769070Z   Downloaded icu_collections v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3810712Z   Downloaded icu_provider v2.3.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3828447Z   Downloaded icu_normalizer_data v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3842385Z   Downloaded proc-macro2 v1.0.107
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3861774Z   Downloaded socket2 v0.6.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3873533Z   Downloaded icu_properties_data v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3944676Z   Downloaded serde v1.0.229
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3967210Z   Downloaded indexmap v2.14.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.3996827Z   Downloaded jni v0.21.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4040945Z   Downloaded quinn v0.11.12
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4062850Z   Downloaded rustls-webpki v0.103.16
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4086587Z   Downloaded combine v4.6.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4110170Z   Downloaded tokio-util v0.7.20
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4162853Z   Downloaded hyper v1.12.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4209095Z   Downloaded idna v1.1.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4235656Z   Downloaded reqwest v0.12.28
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4271256Z   Downloaded cc v1.11.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4298973Z   Downloaded serde_json v1.0.151
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4347064Z   Downloaded quinn-proto v0.11.19
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4392154Z   Downloaded syn v2.0.119
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4463668Z   Downloaded syn v3.0.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4534297Z   Downloaded rustls v0.23.46
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4612905Z   Downloaded icu_normalizer v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4679713Z   Downloaded libc v0.2.191
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.4999640Z   Downloaded tokio v1.54.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.5308444Z   Downloaded ring v0.17.14
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.6486314Z    Compiling proc-macro2 v1.0.107
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.6487167Z    Compiling quote v1.0.47
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.6487501Z    Compiling unicode-ident v1.0.26
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.6487753Z    Compiling libc v0.2.191
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.7155201Z    Compiling bytes v1.12.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.7914971Z    Compiling stable_deref_trait v1.2.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.8193005Z    Compiling pin-project-lite v0.2.17
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.8589991Z    Compiling futures-core v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:21.9499278Z    Compiling itoa v1.0.18
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.0515052Z    Compiling shlex v2.0.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.1415224Z    Compiling find-msvc-tools v0.1.15
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.2454194Z    Compiling syn v3.0.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.2754675Z    Compiling cc v1.11.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.2880077Z    Compiling once_cell v1.21.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.4021629Z    Compiling smallvec v1.16.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.5365204Z    Compiling litemap v0.8.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.6525244Z    Compiling socket2 v0.6.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:22.6781260Z    Compiling mio v1.2.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.0225083Z    Compiling writeable v0.6.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.0335276Z    Compiling http v1.5.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.1614800Z    Compiling utf8_iter v1.0.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.2515338Z    Compiling icu_properties_data v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.3381149Z    Compiling slab v0.4.12
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.4374987Z    Compiling cfg-if v1.0.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.4405043Z    Compiling ring v0.17.14
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.4668837Z    Compiling icu_normalizer_data v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.5818648Z    Compiling zeroize v1.9.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.6814964Z    Compiling percent-encoding v2.3.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.7771712Z    Compiling rustls-pki-types v1.15.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:23.9405064Z    Compiling http-body v1.1.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.0085033Z    Compiling getrandom v0.2.17
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.0919086Z    Compiling tracing-core v0.1.36
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.0994997Z    Compiling syn v2.0.119
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.4834956Z    Compiling untrusted v0.9.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.5465435Z    Compiling equivalent v1.0.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.5835040Z    Compiling synstructure v0.14.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:24.9725190Z    Compiling futures-sink v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:25.0294906Z    Compiling hashbrown v0.17.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:25.3955179Z    Compiling serde_core v1.0.229
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:25.5366170Z    Compiling futures-task v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:25.6142858Z    Compiling httparse v1.10.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:25.6330773Z    Compiling zerofrom-derive v0.1.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:25.7680303Z    Compiling yoke-derive v0.8.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.1903454Z    Compiling zerovec-derive v0.11.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.3715085Z    Compiling zerofrom v0.1.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.3814878Z    Compiling displaydoc v0.2.7
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.4375671Z    Compiling yoke v0.8.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.4785080Z    Compiling tokio-macros v2.7.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.7747562Z    Compiling zerotrie v0.2.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.8259568Z    Compiling tokio v1.54.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.8734729Z    Compiling zerovec v0.11.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:26.9945093Z    Compiling futures-util v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:27.2454920Z    Compiling tinystr v0.8.4
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:27.3544522Z    Compiling icu_locale_core v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.2225371Z    Compiling potential_utf v0.1.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.2555101Z    Compiling icu_provider v2.3.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.3035428Z    Compiling icu_collections v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.3835143Z    Compiling indexmap v2.14.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.4665586Z    Compiling tracing v0.1.44
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.6055489Z    Compiling icu_properties v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.6754827Z    Compiling icu_normalizer v2.3.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.8564968Z    Compiling fnv v1.0.7
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.9035158Z    Compiling try-lock v0.2.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:28.9498946Z    Compiling rustls v0.23.46
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.0444936Z    Compiling atomic-waker v1.1.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.1034967Z    Compiling tower-service v0.3.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.1315532Z    Compiling want v0.3.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.2214792Z    Compiling rustls-webpki v0.103.16
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.5635602Z    Compiling idna_adapter v1.2.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.8115003Z    Compiling tokio-util v0.7.20
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:29.9995018Z    Compiling form_urlencoded v1.2.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:30.0856019Z    Compiling futures-channel v0.3.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:30.2205049Z    Compiling h2 v0.4.20
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:30.3223991Z    Compiling httpdate v1.0.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:30.4685020Z    Compiling subtle v2.6.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:30.5395076Z    Compiling serde v1.0.229
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:30.7395034Z    Compiling idna v1.1.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.1024404Z    Compiling jni-sys-macros v0.4.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.3219419Z    Compiling sync_wrapper v1.0.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.3617344Z    Compiling base64 v0.23.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.3765499Z    Compiling tower-layer v0.3.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.4705510Z    Compiling jni-sys v0.3.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.5789827Z    Compiling memchr v2.8.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:31.6865504Z    Compiling ipnet v2.12.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:32.0645633Z    Compiling thiserror v1.0.69
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:32.0764989Z    Compiling zmij v1.0.23
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:32.2218001Z    Compiling hyper v1.12.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:32.2312801Z    Compiling tower v0.5.3
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:32.5594700Z    Compiling jni-sys v0.4.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:32.7505181Z    Compiling url v2.5.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.3484931Z    Compiling tokio-rustls v0.26.6
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.5265739Z    Compiling hyper-util v0.1.21
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.5547357Z    Compiling thiserror-impl v1.0.69
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.6804704Z    Compiling webpki-roots v1.0.11
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.7375400Z    Compiling log v0.4.34
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.8386490Z    Compiling ryu v1.0.23
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:33.9445428Z    Compiling serde_json v1.0.151
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.0395558Z    Compiling bitflags v2.13.2
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.1695081Z    Compiling tower-http v0.6.11
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.3182799Z    Compiling hyper-rustls v0.27.10
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.4164788Z    Compiling serde_urlencoded v0.7.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.5624126Z    Compiling combine v4.6.8
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.6334983Z    Compiling http-body-util v0.1.5
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.7655122Z    Compiling cesu8 v1.1.0
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.7904914Z    Compiling base64 v0.22.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:34.9975352Z    Compiling reqwest v0.12.28
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:37.0315109Z    Compiling jni v0.21.1
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:37.9291682Z    Compiling loopback_http_proxy v0.1.1 (/home/runner/work/local-proxy-server/local-proxy-server/src/main/rust)
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6655195Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 17.72s
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6913370Z      Running unittests src/lib.rs (src/main/rust/target/debug/build/loopback_http_proxy/7f699c42142f6f7a/out/loopback_http_proxy-7f699c42142f6f7a)
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6935412Z 
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6935670Z running 5 tests
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6941522Z test tests::blocks_private_reserved_and_mapped_addresses ... ok
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6942398Z test tests::explicit_request_headers_preserve_client_choices_without_cookie_or_token_override ... ok
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6943399Z test tests::validates_urls_and_strips_transport_credentials ... ok
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6948332Z test tests::lifecycle_binds_only_loopback_and_releases_port ... ok
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6964509Z test tests::real_http_checks_origin_authentication_preflight_and_request_limits ... ok
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6964823Z 
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6965207Z test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+build	Run cargo test --locked --manifest-path src/main/rust/Cargo.toml	2026-12-16T09:52:38.6965548Z 
+build	Run gradle/actions/setup-gradle@v4	﻿2026-12-16T09:52:38.7220084Z ##[group]Run gradle/actions/setup-gradle@v4
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7220278Z with:
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7220398Z   cache-disabled: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7220528Z   cache-read-only: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7220660Z   cache-write-only: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7220802Z   cache-overwrite-existing: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7220950Z   cache-cleanup: on-success
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7221110Z   gradle-home-cache-includes: caches
+build	Run gradle/actions/setup-gradle@v4	notifications
+build	Run gradle/actions/setup-gradle@v4	
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7221292Z   add-job-summary: always
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7221435Z   add-job-summary-as-pr-comment: never
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7221592Z   dependency-graph: disabled
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7221780Z   dependency-graph-report-dir: dependency-graph-reports
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7222007Z   dependency-graph-continue-on-failure: true
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7222177Z   build-scan-publish: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7222315Z   validate-wrappers: true
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7222457Z   allow-snapshot-wrappers: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7222608Z   gradle-home-cache-strict-match: false
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7222802Z   workflow-job-context: null
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7224447Z   github-token: ***
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7224568Z env:
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7224742Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7225006Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7225224Z   ANDROID_HOME: /usr/local/lib/android/sdk
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7225387Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.7225542Z ##[endgroup]
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.9809792Z Merged default JDK locations into /home/runner/.m2/toolchains.xml
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.9811122Z Preparing cache for cleanup.
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:38.9828638Z ##[group]Restore Gradle state from cache
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:39.2454970Z Gradle User Home cache not found. Will initialize empty.
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:39.2455505Z ##[endgroup]
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:39.2695649Z ##[group]All Gradle Wrapper jars are valid
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:39.2696584Z ✓ Found known Gradle Wrapper JAR files:
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:39.2697129Z   e996d452d2645e70c01c11143ca2d3742734a28da2bf61f25c82bdc288c9e637 gradle/wrapper/gradle-wrapper.jar
+build	Run gradle/actions/setup-gradle@v4	2026-12-16T09:52:39.2697700Z ##[endgroup]
+build	Build and package Maven repository	﻿2026-12-16T09:52:39.2818137Z ##[group]Run version=0.1.1
+build	Build and package Maven repository	2026-12-16T09:52:39.2818322Z ^[[36;1mversion=0.1.1^[[0m
+build	Build and package Maven repository	2026-12-16T09:52:39.2818512Z ^[[36;1mif [[ "$GITHUB_REF_TYPE" == tag ]]; then version="${GITHUB_REF_NAME#v}"; fi^[[0m
+build	Build and package Maven repository	2026-12-16T09:52:39.2818892Z ^[[36;1mbash gradlew assembleRelease publishReleasePublicationToReleaseBundleRepository -PreleaseVersion="$version"^[[0m
+build	Build and package Maven repository	2026-12-16T09:52:39.2819252Z ^[[36;1m(cd build/maven && zip -qr ../local-proxy-server-maven.zip .)^[[0m
+build	Build and package Maven repository	2026-12-16T09:52:39.2846864Z shell: /usr/bin/bash -e {0}
+build	Build and package Maven repository	2026-12-16T09:52:39.2847006Z env:
+build	Build and package Maven repository	2026-12-16T09:52:39.2847178Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Build and package Maven repository	2026-12-16T09:52:39.2847446Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Build and package Maven repository	2026-12-16T09:52:39.2847666Z   ANDROID_HOME: /usr/local/lib/android/sdk
+build	Build and package Maven repository	2026-12-16T09:52:39.2847831Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+build	Build and package Maven repository	2026-12-16T09:52:39.2848008Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+build	Build and package Maven repository	2026-12-16T09:52:39.2848180Z   GRADLE_USER_HOME: /home/runner/.gradle
+build	Build and package Maven repository	2026-12-16T09:52:39.2848370Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+build	Build and package Maven repository	2026-12-16T09:52:39.2848540Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+build	Build and package Maven repository	2026-12-16T09:52:39.2848776Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+build	Build and package Maven repository	2026-12-16T09:52:39.2849034Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+build	Build and package Maven repository	2026-12-16T09:52:39.2849207Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+build	Build and package Maven repository	2026-12-16T09:52:39.2849517Z ##[endgroup]
+build	Build and package Maven repository	2026-12-16T09:52:39.3691656Z Downloading https://services.gradle.org/distributions/gradle-8.13-bin.zip
+build	Build and package Maven repository	2026-12-16T09:52:40.3302469Z .............10%.............20%.............30%.............40%.............50%.............60%.............70%.............80%.............90%.............100%
+build	Build and package Maven repository	2026-12-16T09:52:41.2135636Z 
+build	Build and package Maven repository	2026-12-16T09:52:41.2136495Z Welcome to Gradle 8.13!
+build	Build and package Maven repository	2026-12-16T09:52:41.2136748Z 
+build	Build and package Maven repository	2026-12-16T09:52:41.2136920Z Here are the highlights of this release:
+build	Build and package Maven repository	2026-12-16T09:52:41.2137299Z  - Daemon JVM auto-provisioning
+build	Build and package Maven repository	2026-12-16T09:52:41.2137783Z  - Enhancements for Scala plugin and JUnit testing
+build	Build and package Maven repository	2026-12-16T09:52:41.2138225Z  - Improvements for build authors and plugin developers
+build	Build and package Maven repository	2026-12-16T09:52:41.2138474Z 
+build	Build and package Maven repository	2026-12-16T09:52:41.2138760Z For more details see https://docs.gradle.org/8.13/release-notes.html
+build	Build and package Maven repository	2026-12-16T09:52:41.2139014Z 
+build	Build and package Maven repository	2026-12-16T09:52:41.3131775Z Starting a Gradle Daemon (subsequent builds will be faster)
+build	Build and package Maven repository	2026-12-16T09:53:22.4168119Z warning: Environment variable `ANDROID_NDK_HOME = "/usr/local/lib/android/sdk/ndk/27.0.12077973"` doesn't match `ANDROID_NDK_ROOT = "/usr/local/lib/android/sdk/ndk/27.3.13750724"`
+build	Build and package Maven repository	2026-12-16T09:53:22.4168809Z 
+build	Build and package Maven repository	2026-12-16T09:53:22.4194788Z     Building armeabi-v7a (armv7-linux-androideabi)
+build	Build and package Maven repository	2026-12-16T09:53:22.4195277Z > Task :buildNativeProxy
+build	Build and package Maven repository	2026-12-16T09:53:22.4204945Z    Compiling proc-macro2 v1.0.107
+build	Build and package Maven repository	2026-12-16T09:53:22.4205471Z    Compiling quote v1.0.47
+build	Build and package Maven repository	2026-12-16T09:53:22.4205907Z    Compiling unicode-ident v1.0.26
+build	Build and package Maven repository	2026-12-16T09:53:22.4206384Z    Compiling libc v0.2.191
+build	Build and package Maven repository	2026-12-16T09:53:22.4206814Z    Compiling bytes v1.12.1
+build	Build and package Maven repository	2026-12-16T09:53:22.4207216Z    Compiling stable_deref_trait v1.2.1
+build	Build and package Maven repository	2026-12-16T09:53:22.4207659Z    Compiling pin-project-lite v0.2.17
+build	Build and package Maven repository	2026-12-16T09:53:22.4208077Z    Compiling futures-core v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:22.4208471Z    Compiling itoa v1.0.18
+build	Build and package Maven repository	2026-12-16T09:53:22.4208853Z    Compiling syn v3.0.6
+build	Build and package Maven repository	2026-12-16T09:53:22.4209237Z    Compiling socket2 v0.6.5
+build	Build and package Maven repository	2026-12-16T09:53:22.4209639Z    Compiling mio v1.2.4
+build	Build and package Maven repository	2026-12-16T09:53:22.4210026Z    Compiling find-msvc-tools v0.1.15
+build	Build and package Maven repository	2026-12-16T09:53:22.4210429Z    Compiling shlex v2.0.1
+build	Build and package Maven repository	2026-12-16T09:53:22.4210795Z    Compiling cc v1.11.1
+build	Build and package Maven repository	2026-12-16T09:53:22.4211161Z    Compiling litemap v0.8.3
+build	Build and package Maven repository	2026-12-16T09:53:22.4211541Z    Compiling writeable v0.6.4
+build	Build and package Maven repository	2026-12-16T09:53:22.4211936Z    Compiling once_cell v1.21.4
+build	Build and package Maven repository	2026-12-16T09:53:22.4212333Z    Compiling smallvec v1.16.2
+build	Build and package Maven repository	2026-12-16T09:53:22.4212745Z    Compiling http v1.5.0
+build	Build and package Maven repository	2026-12-16T09:53:22.4213128Z    Compiling slab v0.4.12
+build	Build and package Maven repository	2026-12-16T09:53:22.4213546Z    Compiling icu_properties_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:22.4214701Z    Compiling icu_normalizer_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:22.4215206Z    Compiling utf8_iter v1.0.4
+build	Build and package Maven repository	2026-12-16T09:53:22.4215611Z    Compiling cfg-if v1.0.5
+build	Build and package Maven repository	2026-12-16T09:53:22.4216020Z    Compiling percent-encoding v2.3.2
+build	Build and package Maven repository	2026-12-16T09:53:22.4216445Z    Compiling zeroize v1.9.1
+build	Build and package Maven repository	2026-12-16T09:53:22.4216857Z    Compiling rustls-pki-types v1.15.1
+build	Build and package Maven repository	2026-12-16T09:53:22.7129161Z    Compiling ring v0.17.14
+build	Build and package Maven repository	2026-12-16T09:53:22.7145206Z    Compiling http-body v1.1.0
+build	Build and package Maven repository	2026-12-16T09:53:22.8135055Z    Compiling getrandom v0.2.17
+build	Build and package Maven repository	2026-12-16T09:53:22.8154748Z    Compiling tracing-core v0.1.36
+build	Build and package Maven repository	2026-12-16T09:53:22.9129187Z    Compiling syn v2.0.119
+build	Build and package Maven repository	2026-12-16T09:53:23.3129667Z    Compiling hashbrown v0.17.1
+build	Build and package Maven repository	2026-12-16T09:53:23.7149895Z    Compiling synstructure v0.14.0
+build	Build and package Maven repository	2026-12-16T09:53:24.1147992Z    Compiling futures-task v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:24.2158201Z    Compiling untrusted v0.9.0
+build	Build and package Maven repository	2026-12-16T09:53:24.2158975Z    Compiling httparse v1.10.1
+build	Build and package Maven repository	2026-12-16T09:53:24.3134979Z    Compiling equivalent v1.0.3
+build	Build and package Maven repository	2026-12-16T09:53:24.4140238Z    Compiling serde_core v1.0.229
+build	Build and package Maven repository	2026-12-16T09:53:24.5143857Z    Compiling futures-sink v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:24.5164543Z    Compiling indexmap v2.14.2
+build	Build and package Maven repository	2026-12-16T09:53:24.7135367Z    Compiling zerofrom-derive v0.1.8
+build	Build and package Maven repository	2026-12-16T09:53:25.0154926Z    Compiling yoke-derive v0.8.4
+build	Build and package Maven repository	2026-12-16T09:53:25.1128998Z    Compiling zerovec-derive v0.11.6
+build	Build and package Maven repository	2026-12-16T09:53:25.4137436Z    Compiling zerofrom v0.1.8
+build	Build and package Maven repository	2026-12-16T09:53:25.4165087Z    Compiling displaydoc v0.2.7
+build	Build and package Maven repository	2026-12-16T09:53:25.4194850Z    Compiling tokio-macros v2.7.2
+build	Build and package Maven repository	2026-12-16T09:53:25.6139166Z    Compiling yoke v0.8.3
+build	Build and package Maven repository	2026-12-16T09:53:25.8147554Z    Compiling tokio v1.54.1
+build	Build and package Maven repository	2026-12-16T09:53:25.8174582Z    Compiling zerotrie v0.2.5
+build	Build and package Maven repository	2026-12-16T09:53:25.8175207Z    Compiling zerovec v0.11.8
+build	Build and package Maven repository	2026-12-16T09:53:26.1140908Z    Compiling futures-util v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:26.2134946Z    Compiling tinystr v0.8.4
+build	Build and package Maven repository	2026-12-16T09:53:26.3129297Z    Compiling icu_locale_core v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:27.4135225Z    Compiling potential_utf v0.1.6
+build	Build and package Maven repository	2026-12-16T09:53:27.5140423Z    Compiling icu_collections v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:27.5164542Z    Compiling icu_provider v2.3.1
+build	Build and package Maven repository	2026-12-16T09:53:27.6146310Z    Compiling tracing v0.1.44
+build	Build and package Maven repository	2026-12-16T09:53:27.7156377Z    Compiling icu_normalizer v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:27.8128926Z    Compiling icu_properties v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:27.9135211Z    Compiling rustls v0.23.46
+build	Build and package Maven repository	2026-12-16T09:53:27.9154393Z    Compiling fnv v1.0.7
+build	Build and package Maven repository	2026-12-16T09:53:28.0147459Z    Compiling atomic-waker v1.1.2
+build	Build and package Maven repository	2026-12-16T09:53:28.0174812Z    Compiling tower-service v0.3.3
+build	Build and package Maven repository	2026-12-16T09:53:28.1135340Z    Compiling try-lock v0.2.5
+build	Build and package Maven repository	2026-12-16T09:53:28.1154609Z    Compiling want v0.3.2
+build	Build and package Maven repository	2026-12-16T09:53:28.2134855Z    Compiling rustls-webpki v0.103.16
+build	Build and package Maven repository	2026-12-16T09:53:28.8141609Z    Compiling tokio-util v0.7.20
+build	Build and package Maven repository	2026-12-16T09:53:29.2145064Z    Compiling h2 v0.4.20
+build	Build and package Maven repository	2026-12-16T09:53:29.3147427Z    Compiling idna_adapter v1.2.2
+build	Build and package Maven repository	2026-12-16T09:53:29.4135228Z    Compiling form_urlencoded v1.2.2
+build	Build and package Maven repository	2026-12-16T09:53:29.5154860Z    Compiling futures-channel v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:29.6144870Z    Compiling subtle v2.6.1
+build	Build and package Maven repository	2026-12-16T09:53:29.7128884Z    Compiling httpdate v1.0.3
+build	Build and package Maven repository	2026-12-16T09:53:29.9165276Z    Compiling serde v1.0.229
+build	Build and package Maven repository	2026-12-16T09:53:30.0135190Z    Compiling idna v1.1.0
+build	Build and package Maven repository	2026-12-16T09:53:30.4149146Z    Compiling jni-sys-macros v0.4.1
+build	Build and package Maven repository	2026-12-16T09:53:30.6129050Z    Compiling sync_wrapper v1.0.2
+build	Build and package Maven repository	2026-12-16T09:53:30.6174950Z    Compiling zmij v1.0.23
+build	Build and package Maven repository	2026-12-16T09:53:30.7129036Z    Compiling tower-layer v0.3.3
+build	Build and package Maven repository	2026-12-16T09:53:30.8145029Z    Compiling memchr v2.8.3
+build	Build and package Maven repository	2026-12-16T09:53:30.8174692Z    Compiling ipnet v2.12.2
+build	Build and package Maven repository	2026-12-16T09:53:31.0144945Z    Compiling thiserror v1.0.69
+build	Build and package Maven repository	2026-12-16T09:53:31.2145228Z    Compiling hyper v1.12.0
+build	Build and package Maven repository	2026-12-16T09:53:31.3129105Z    Compiling base64 v0.23.1
+build	Build and package Maven repository	2026-12-16T09:53:31.5131532Z    Compiling jni-sys v0.3.1
+build	Build and package Maven repository	2026-12-16T09:53:31.7145106Z    Compiling tower v0.5.3
+build	Build and package Maven repository	2026-12-16T09:53:32.0135046Z    Compiling jni-sys v0.4.1
+build	Build and package Maven repository	2026-12-16T09:53:32.2144846Z    Compiling hyper-util v0.1.21
+build	Build and package Maven repository	2026-12-16T09:53:32.4156124Z    Compiling url v2.5.8
+build	Build and package Maven repository	2026-12-16T09:53:32.9128264Z    Compiling tokio-rustls v0.26.6
+build	Build and package Maven repository	2026-12-16T09:53:33.2128838Z    Compiling thiserror-impl v1.0.69
+build	Build and package Maven repository	2026-12-16T09:53:33.3145822Z    Compiling webpki-roots v1.0.11
+build	Build and package Maven repository	2026-12-16T09:53:33.4134672Z    Compiling serde_json v1.0.151
+build	Build and package Maven repository	2026-12-16T09:53:33.4165081Z    Compiling bitflags v2.13.2
+build	Build and package Maven repository	2026-12-16T09:53:33.4184937Z    Compiling ryu v1.0.23
+build	Build and package Maven repository	2026-12-16T09:53:33.6135093Z    Compiling log v0.4.34
+build	Build and package Maven repository	2026-12-16T09:53:33.6154749Z    Compiling serde_urlencoded v0.7.1
+build	Build and package Maven repository	2026-12-16T09:53:33.7134300Z    Compiling tower-http v0.6.11
+build	Build and package Maven repository	2026-12-16T09:53:33.7165677Z    Compiling hyper-rustls v0.27.10
+build	Build and package Maven repository	2026-12-16T09:53:34.0154940Z    Compiling combine v4.6.8
+build	Build and package Maven repository	2026-12-16T09:53:34.0214864Z    Compiling http-body-util v0.1.5
+build	Build and package Maven repository	2026-12-16T09:53:34.1141015Z    Compiling base64 v0.22.1
+build	Build and package Maven repository	2026-12-16T09:53:34.2137486Z    Compiling cesu8 v1.1.0
+build	Build and package Maven repository	2026-12-16T09:53:34.3158778Z    Compiling reqwest v0.12.28
+build	Build and package Maven repository	2026-12-16T09:53:36.5145461Z    Compiling jni v0.21.1
+build	Build and package Maven repository	2026-12-16T09:53:37.9145851Z    Compiling loopback_http_proxy v0.1.1 (/home/runner/work/local-proxy-server/local-proxy-server/src/main/rust)
+build	Build and package Maven repository	2026-12-16T09:53:50.1128328Z     Finished `release` profile [optimized] target(s) in 29.61s
+build	Build and package Maven repository	2026-12-16T09:53:50.1128835Z     Building arm64-v8a (aarch64-linux-android)
+build	Build and package Maven repository	2026-12-16T09:53:50.2155074Z    Compiling libc v0.2.191
+build	Build and package Maven repository	2026-12-16T09:53:50.2155991Z    Compiling stable_deref_trait v1.2.1
+build	Build and package Maven repository	2026-12-16T09:53:50.2206805Z    Compiling bytes v1.12.1
+build	Build and package Maven repository	2026-12-16T09:53:50.2207210Z    Compiling zerofrom v0.1.8
+build	Build and package Maven repository	2026-12-16T09:53:50.3144948Z    Compiling pin-project-lite v0.2.17
+build	Build and package Maven repository	2026-12-16T09:53:50.3164866Z    Compiling yoke v0.8.3
+build	Build and package Maven repository	2026-12-16T09:53:50.3165491Z    Compiling futures-core v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:50.4152807Z    Compiling zerovec v0.11.8
+build	Build and package Maven repository	2026-12-16T09:53:50.4194646Z    Compiling itoa v1.0.18
+build	Build and package Maven repository	2026-12-16T09:53:50.6135048Z    Compiling once_cell v1.21.4
+build	Build and package Maven repository	2026-12-16T09:53:50.6154760Z    Compiling mio v1.2.4
+build	Build and package Maven repository	2026-12-16T09:53:50.7128446Z    Compiling socket2 v0.6.5
+build	Build and package Maven repository	2026-12-16T09:53:50.7154937Z    Compiling smallvec v1.16.2
+build	Build and package Maven repository	2026-12-16T09:53:50.8135516Z    Compiling tinystr v0.8.4
+build	Build and package Maven repository	2026-12-16T09:53:50.8145256Z    Compiling litemap v0.8.3
+build	Build and package Maven repository	2026-12-16T09:53:50.9128993Z    Compiling tokio v1.54.1
+build	Build and package Maven repository	2026-12-16T09:53:50.9154914Z    Compiling writeable v0.6.4
+build	Build and package Maven repository	2026-12-16T09:53:51.0129340Z    Compiling potential_utf v0.1.6
+build	Build and package Maven repository	2026-12-16T09:53:51.0154964Z    Compiling icu_locale_core v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:51.1147242Z    Compiling http v1.5.0
+build	Build and package Maven repository	2026-12-16T09:53:51.1174374Z    Compiling zerotrie v0.2.5
+build	Build and package Maven repository	2026-12-16T09:53:51.3135034Z    Compiling slab v0.4.12
+build	Build and package Maven repository	2026-12-16T09:53:51.4151704Z    Compiling utf8_iter v1.0.4
+build	Build and package Maven repository	2026-12-16T09:53:51.5128507Z    Compiling cfg-if v1.0.5
+build	Build and package Maven repository	2026-12-16T09:53:51.5145952Z    Compiling icu_collections v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:51.9128835Z    Compiling icu_provider v2.3.1
+build	Build and package Maven repository	2026-12-16T09:53:51.9150809Z    Compiling icu_normalizer_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:51.9174567Z    Compiling icu_properties_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:51.9204474Z    Compiling ring v0.17.14
+build	Build and package Maven repository	2026-12-16T09:53:52.1128746Z    Compiling zeroize v1.9.1
+build	Build and package Maven repository	2026-12-16T09:53:52.1163110Z    Compiling percent-encoding v2.3.2
+build	Build and package Maven repository	2026-12-16T09:53:52.2145304Z    Compiling rustls-pki-types v1.15.1
+build	Build and package Maven repository	2026-12-16T09:53:52.4165112Z    Compiling http-body v1.1.0
+build	Build and package Maven repository	2026-12-16T09:53:52.4194896Z    Compiling getrandom v0.2.17
+build	Build and package Maven repository	2026-12-16T09:53:52.5128380Z    Compiling tracing-core v0.1.36
+build	Build and package Maven repository	2026-12-16T09:53:52.6162603Z    Compiling futures-sink v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:52.7135418Z    Compiling equivalent v1.0.3
+build	Build and package Maven repository	2026-12-16T09:53:52.7168489Z    Compiling untrusted v0.9.0
+build	Build and package Maven repository	2026-12-16T09:53:52.8129293Z    Compiling futures-task v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:52.9153451Z    Compiling hashbrown v0.17.1
+build	Build and package Maven repository	2026-12-16T09:53:53.0145076Z    Compiling serde_core v1.0.229
+build	Build and package Maven repository	2026-12-16T09:53:53.1135002Z    Compiling futures-util v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:53.3135017Z    Compiling indexmap v2.14.2
+build	Build and package Maven repository	2026-12-16T09:53:53.8131931Z    Compiling tracing v0.1.44
+build	Build and package Maven repository	2026-12-16T09:53:53.9164781Z    Compiling httparse v1.10.1
+build	Build and package Maven repository	2026-12-16T09:53:53.9194530Z    Compiling icu_normalizer v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:54.4145085Z    Compiling tokio-util v0.7.20
+build	Build and package Maven repository	2026-12-16T09:53:54.5152451Z    Compiling icu_properties v2.3.0
+build	Build and package Maven repository	2026-12-16T09:53:54.9128376Z    Compiling tower-service v0.3.3
+build	Build and package Maven repository	2026-12-16T09:53:55.0185129Z    Compiling fnv v1.0.7
+build	Build and package Maven repository	2026-12-16T09:53:55.0186088Z    Compiling atomic-waker v1.1.2
+build	Build and package Maven repository	2026-12-16T09:53:55.1172293Z    Compiling try-lock v0.2.5
+build	Build and package Maven repository	2026-12-16T09:53:55.1184716Z    Compiling want v0.3.2
+build	Build and package Maven repository	2026-12-16T09:53:55.2129154Z    Compiling h2 v0.4.20
+build	Build and package Maven repository	2026-12-16T09:53:55.5145049Z    Compiling idna_adapter v1.2.2
+build	Build and package Maven repository	2026-12-16T09:53:55.5158968Z    Compiling rustls v0.23.46
+build	Build and package Maven repository	2026-12-16T09:53:55.5185667Z    Compiling rustls-webpki v0.103.16
+build	Build and package Maven repository	2026-12-16T09:53:55.8130287Z    Compiling form_urlencoded v1.2.2
+build	Build and package Maven repository	2026-12-16T09:53:55.9128415Z    Compiling futures-channel v0.3.34
+build	Build and package Maven repository	2026-12-16T09:53:56.0144925Z    Compiling subtle v2.6.1
+build	Build and package Maven repository	2026-12-16T09:53:56.1128327Z    Compiling httpdate v1.0.3
+build	Build and package Maven repository	2026-12-16T09:53:56.6145155Z    Compiling serde v1.0.229
+build	Build and package Maven repository	2026-12-16T09:53:56.7154844Z    Compiling idna v1.1.0
+build	Build and package Maven repository	2026-12-16T09:53:57.2128154Z    Compiling sync_wrapper v1.0.2
+build	Build and package Maven repository	2026-12-16T09:53:57.3145027Z    Compiling ipnet v2.12.2
+build	Build and package Maven repository	2026-12-16T09:53:57.4128148Z    Compiling hyper v1.12.0
+build	Build and package Maven repository	2026-12-16T09:53:57.7143081Z    Compiling tower-layer v0.3.3
+build	Build and package Maven repository	2026-12-16T09:53:57.8185019Z    Compiling base64 v0.23.1
+build	Build and package Maven repository	2026-12-16T09:53:58.1174786Z    Compiling memchr v2.8.3
+build	Build and package Maven repository	2026-12-16T09:53:58.5135190Z    Compiling hyper-util v0.1.21
+build	Build and package Maven repository	2026-12-16T09:53:58.6131296Z    Compiling zmij v1.0.23
+build	Build and package Maven repository	2026-12-16T09:53:58.6178067Z    Compiling tower v0.5.3
+build	Build and package Maven repository	2026-12-16T09:53:58.9142384Z    Compiling tokio-rustls v0.26.6
+build	Build and package Maven repository	2026-12-16T09:53:59.0128019Z    Compiling thiserror v1.0.69
+build	Build and package Maven repository	2026-12-16T09:53:59.1134905Z    Compiling jni-sys v0.3.1
+build	Build and package Maven repository	2026-12-16T09:53:59.1154659Z    Compiling jni-sys v0.4.1
+build	Build and package Maven repository	2026-12-16T09:53:59.2145056Z    Compiling url v2.5.8
+build	Build and package Maven repository	2026-12-16T09:53:59.5145007Z    Compiling webpki-roots v1.0.11
+build	Build and package Maven repository	2026-12-16T09:53:59.5184793Z    Compiling ryu v1.0.23
+build	Build and package Maven repository	2026-12-16T09:53:59.6155024Z    Compiling bitflags v2.13.2
+build	Build and package Maven repository	2026-12-16T09:53:59.6181547Z    Compiling log v0.4.34
+build	Build and package Maven repository	2026-12-16T09:53:59.7155103Z    Compiling serde_json v1.0.151
+build	Build and package Maven repository	2026-12-16T09:53:59.8195049Z    Compiling tower-http v0.6.11
+build	Build and package Maven repository	2026-12-16T09:53:59.8224990Z    Compiling serde_urlencoded v0.7.1
+build	Build and package Maven repository	2026-12-16T09:53:59.9133921Z    Compiling hyper-rustls v0.27.10
+build	Build and package Maven repository	2026-12-16T09:54:00.1128363Z    Compiling combine v4.6.8
+build	Build and package Maven repository	2026-12-16T09:54:00.1155210Z    Compiling http-body-util v0.1.5
+build	Build and package Maven repository	2026-12-16T09:54:00.3134960Z    Compiling cesu8 v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:00.3164584Z    Compiling base64 v0.22.1
+build	Build and package Maven repository	2026-12-16T09:54:00.5164907Z    Compiling reqwest v0.12.28
+build	Build and package Maven repository	2026-12-16T09:54:02.7132788Z    Compiling jni v0.21.1
+build	Build and package Maven repository	2026-12-16T09:54:04.0128536Z    Compiling loopback_http_proxy v0.1.1 (/home/runner/work/local-proxy-server/local-proxy-server/src/main/rust)
+build	Build and package Maven repository	2026-12-16T09:54:15.9135549Z     Finished `release` profile [optimized] target(s) in 25.71s
+build	Build and package Maven repository	2026-12-16T09:54:15.9136346Z     Building x86 (i686-linux-android)
+build	Build and package Maven repository	2026-12-16T09:54:15.9136991Z    Compiling libc v0.2.191
+build	Build and package Maven repository	2026-12-16T09:54:15.9137418Z    Compiling stable_deref_trait v1.2.1
+build	Build and package Maven repository	2026-12-16T09:54:15.9137850Z    Compiling bytes v1.12.1
+build	Build and package Maven repository	2026-12-16T09:54:15.9138202Z    Compiling zerofrom v0.1.8
+build	Build and package Maven repository	2026-12-16T09:54:16.0147134Z    Compiling pin-project-lite v0.2.17
+build	Build and package Maven repository	2026-12-16T09:54:16.0174796Z    Compiling yoke v0.8.3
+build	Build and package Maven repository	2026-12-16T09:54:16.0204942Z    Compiling futures-core v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:16.1137031Z    Compiling itoa v1.0.18
+build	Build and package Maven repository	2026-12-16T09:54:16.1164694Z    Compiling zerovec v0.11.8
+build	Build and package Maven repository	2026-12-16T09:54:16.2144805Z    Compiling once_cell v1.21.4
+build	Build and package Maven repository	2026-12-16T09:54:16.3135126Z    Compiling smallvec v1.16.2
+build	Build and package Maven repository	2026-12-16T09:54:16.4128707Z    Compiling socket2 v0.6.5
+build	Build and package Maven repository	2026-12-16T09:54:16.4154846Z    Compiling mio v1.2.4
+build	Build and package Maven repository	2026-12-16T09:54:16.4184620Z    Compiling litemap v0.8.3
+build	Build and package Maven repository	2026-12-16T09:54:16.5128232Z    Compiling tinystr v0.8.4
+build	Build and package Maven repository	2026-12-16T09:54:16.5130741Z    Compiling writeable v0.6.4
+build	Build and package Maven repository	2026-12-16T09:54:16.6156226Z    Compiling tokio v1.54.1
+build	Build and package Maven repository	2026-12-16T09:54:16.7154999Z    Compiling icu_locale_core v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:16.7181820Z    Compiling potential_utf v0.1.6
+build	Build and package Maven repository	2026-12-16T09:54:16.7204401Z    Compiling http v1.5.0
+build	Build and package Maven repository	2026-12-16T09:54:16.8129844Z    Compiling zerotrie v0.2.5
+build	Build and package Maven repository	2026-12-16T09:54:17.0155054Z    Compiling cfg-if v1.0.5
+build	Build and package Maven repository	2026-12-16T09:54:17.0204621Z    Compiling slab v0.4.12
+build	Build and package Maven repository	2026-12-16T09:54:17.1146579Z    Compiling utf8_iter v1.0.4
+build	Build and package Maven repository	2026-12-16T09:54:17.2147583Z    Compiling icu_collections v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:17.6165254Z    Compiling icu_provider v2.3.1
+build	Build and package Maven repository	2026-12-16T09:54:17.7144927Z    Compiling icu_normalizer_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:17.7174842Z    Compiling icu_properties_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:17.7204980Z    Compiling ring v0.17.14
+build	Build and package Maven repository	2026-12-16T09:54:17.9129435Z    Compiling percent-encoding v2.3.2
+build	Build and package Maven repository	2026-12-16T09:54:17.9164686Z    Compiling zeroize v1.9.1
+build	Build and package Maven repository	2026-12-16T09:54:18.0135842Z    Compiling rustls-pki-types v1.15.1
+build	Build and package Maven repository	2026-12-16T09:54:18.1174856Z    Compiling http-body v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:18.2128011Z    Compiling getrandom v0.2.17
+build	Build and package Maven repository	2026-12-16T09:54:18.3128373Z    Compiling tracing-core v0.1.36
+build	Build and package Maven repository	2026-12-16T09:54:18.4134217Z    Compiling equivalent v1.0.3
+build	Build and package Maven repository	2026-12-16T09:54:18.4154442Z    Compiling untrusted v0.9.0
+build	Build and package Maven repository	2026-12-16T09:54:18.4165193Z    Compiling hashbrown v0.17.1
+build	Build and package Maven repository	2026-12-16T09:54:18.7154859Z    Compiling futures-task v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:18.7184681Z    Compiling futures-sink v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:18.8145052Z    Compiling futures-util v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:18.9144728Z    Compiling indexmap v2.14.2
+build	Build and package Maven repository	2026-12-16T09:54:19.3135056Z    Compiling serde_core v1.0.229
+build	Build and package Maven repository	2026-12-16T09:54:19.3159524Z    Compiling tracing v0.1.44
+build	Build and package Maven repository	2026-12-16T09:54:19.4127944Z    Compiling httparse v1.10.1
+build	Build and package Maven repository	2026-12-16T09:54:19.5131061Z    Compiling icu_normalizer v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:19.9144851Z    Compiling tokio-util v0.7.20
+build	Build and package Maven repository	2026-12-16T09:54:20.1145233Z    Compiling icu_properties v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:20.4128147Z    Compiling try-lock v0.2.5
+build	Build and package Maven repository	2026-12-16T09:54:20.5134940Z    Compiling fnv v1.0.7
+build	Build and package Maven repository	2026-12-16T09:54:20.5174610Z    Compiling atomic-waker v1.1.2
+build	Build and package Maven repository	2026-12-16T09:54:20.6134878Z    Compiling tower-service v0.3.3
+build	Build and package Maven repository	2026-12-16T09:54:20.6154484Z    Compiling h2 v0.4.20
+build	Build and package Maven repository	2026-12-16T09:54:21.2134818Z    Compiling idna_adapter v1.2.2
+build	Build and package Maven repository	2026-12-16T09:54:21.2164607Z    Compiling rustls-webpki v0.103.16
+build	Build and package Maven repository	2026-12-16T09:54:21.2194461Z    Compiling want v0.3.2
+build	Build and package Maven repository	2026-12-16T09:54:21.3128121Z    Compiling rustls v0.23.46
+build	Build and package Maven repository	2026-12-16T09:54:21.8128101Z    Compiling form_urlencoded v1.2.2
+build	Build and package Maven repository	2026-12-16T09:54:21.9134967Z    Compiling futures-channel v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:22.0144864Z    Compiling httpdate v1.0.3
+build	Build and package Maven repository	2026-12-16T09:54:22.2131109Z    Compiling subtle v2.6.1
+build	Build and package Maven repository	2026-12-16T09:54:22.2154598Z    Compiling serde v1.0.229
+build	Build and package Maven repository	2026-12-16T09:54:22.3133434Z    Compiling idna v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:23.0128094Z    Compiling hyper v1.12.0
+build	Build and package Maven repository	2026-12-16T09:54:23.1152784Z    Compiling sync_wrapper v1.0.2
+build	Build and package Maven repository	2026-12-16T09:54:23.1184728Z    Compiling tower-layer v0.3.3
+build	Build and package Maven repository	2026-12-16T09:54:23.2154803Z    Compiling memchr v2.8.3
+build	Build and package Maven repository	2026-12-16T09:54:23.6146796Z    Compiling ipnet v2.12.2
+build	Build and package Maven repository	2026-12-16T09:54:23.9154862Z    Compiling base64 v0.23.1
+build	Build and package Maven repository	2026-12-16T09:54:24.0145010Z    Compiling thiserror v1.0.69
+build	Build and package Maven repository	2026-12-16T09:54:24.0146602Z    Compiling hyper-util v0.1.21
+build	Build and package Maven repository	2026-12-16T09:54:24.1144946Z    Compiling jni-sys v0.3.1
+build	Build and package Maven repository	2026-12-16T09:54:24.1164603Z    Compiling zmij v1.0.23
+build	Build and package Maven repository	2026-12-16T09:54:24.1194522Z    Compiling tower v0.5.3
+build	Build and package Maven repository	2026-12-16T09:54:24.5135016Z    Compiling jni-sys v0.4.1
+build	Build and package Maven repository	2026-12-16T09:54:24.7127857Z    Compiling url v2.5.8
+build	Build and package Maven repository	2026-12-16T09:54:25.0128276Z    Compiling tokio-rustls v0.26.6
+build	Build and package Maven repository	2026-12-16T09:54:25.2134886Z    Compiling webpki-roots v1.0.11
+build	Build and package Maven repository	2026-12-16T09:54:25.2164752Z    Compiling bitflags v2.13.2
+build	Build and package Maven repository	2026-12-16T09:54:25.2194538Z    Compiling log v0.4.34
+build	Build and package Maven repository	2026-12-16T09:54:25.3151110Z    Compiling ryu v1.0.23
+build	Build and package Maven repository	2026-12-16T09:54:25.4135003Z    Compiling serde_json v1.0.151
+build	Build and package Maven repository	2026-12-16T09:54:25.4164826Z    Compiling tower-http v0.6.11
+build	Build and package Maven repository	2026-12-16T09:54:25.4194649Z    Compiling serde_urlencoded v0.7.1
+build	Build and package Maven repository	2026-12-16T09:54:25.5128241Z    Compiling hyper-rustls v0.27.10
+build	Build and package Maven repository	2026-12-16T09:54:25.7154971Z    Compiling combine v4.6.8
+build	Build and package Maven repository	2026-12-16T09:54:25.7184808Z    Compiling http-body-util v0.1.5
+build	Build and package Maven repository	2026-12-16T09:54:25.8128728Z    Compiling base64 v0.22.1
+build	Build and package Maven repository	2026-12-16T09:54:25.8144688Z    Compiling cesu8 v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:26.0127559Z    Compiling reqwest v0.12.28
+build	Build and package Maven repository	2026-12-16T09:54:28.2127816Z    Compiling jni v0.21.1
+build	Build and package Maven repository	2026-12-16T09:54:29.6128172Z    Compiling loopback_http_proxy v0.1.1 (/home/runner/work/local-proxy-server/local-proxy-server/src/main/rust)
+build	Build and package Maven repository	2026-12-16T09:54:41.6127784Z     Finished `release` profile [optimized] target(s) in 25.73s
+build	Build and package Maven repository	2026-12-16T09:54:41.6128337Z     Building x86_64 (x86_64-linux-android)
+build	Build and package Maven repository	2026-12-16T09:54:41.7127152Z    Compiling libc v0.2.191
+build	Build and package Maven repository	2026-12-16T09:54:41.7127832Z    Compiling stable_deref_trait v1.2.1
+build	Build and package Maven repository	2026-12-16T09:54:41.7128401Z    Compiling bytes v1.12.1
+build	Build and package Maven repository	2026-12-16T09:54:41.7128848Z    Compiling zerofrom v0.1.8
+build	Build and package Maven repository	2026-12-16T09:54:41.7129272Z    Compiling pin-project-lite v0.2.17
+build	Build and package Maven repository	2026-12-16T09:54:41.8145060Z    Compiling yoke v0.8.3
+build	Build and package Maven repository	2026-12-16T09:54:41.8145878Z    Compiling futures-core v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:41.8175087Z    Compiling itoa v1.0.18
+build	Build and package Maven repository	2026-12-16T09:54:41.9145234Z    Compiling zerovec v0.11.8
+build	Build and package Maven repository	2026-12-16T09:54:41.9162569Z    Compiling smallvec v1.16.2
+build	Build and package Maven repository	2026-12-16T09:54:42.0127918Z    Compiling litemap v0.8.3
+build	Build and package Maven repository	2026-12-16T09:54:42.1127892Z    Compiling mio v1.2.4
+build	Build and package Maven repository	2026-12-16T09:54:42.2137882Z    Compiling socket2 v0.6.5
+build	Build and package Maven repository	2026-12-16T09:54:42.2180565Z    Compiling writeable v0.6.4
+build	Build and package Maven repository	2026-12-16T09:54:42.3135016Z    Compiling tinystr v0.8.4
+build	Build and package Maven repository	2026-12-16T09:54:42.3174805Z    Compiling once_cell v1.21.4
+build	Build and package Maven repository	2026-12-16T09:54:42.4155250Z    Compiling tokio v1.54.1
+build	Build and package Maven repository	2026-12-16T09:54:42.4182938Z    Compiling icu_locale_core v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:42.5127974Z    Compiling potential_utf v0.1.6
+build	Build and package Maven repository	2026-12-16T09:54:42.5129424Z    Compiling http v1.5.0
+build	Build and package Maven repository	2026-12-16T09:54:42.5129981Z    Compiling zerotrie v0.2.5
+build	Build and package Maven repository	2026-12-16T09:54:42.8128081Z    Compiling slab v0.4.12
+build	Build and package Maven repository	2026-12-16T09:54:42.8128951Z    Compiling utf8_iter v1.0.4
+build	Build and package Maven repository	2026-12-16T09:54:42.9134763Z    Compiling cfg-if v1.0.5
+build	Build and package Maven repository	2026-12-16T09:54:42.9154736Z    Compiling icu_collections v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:43.3127971Z    Compiling icu_provider v2.3.1
+build	Build and package Maven repository	2026-12-16T09:54:43.4128862Z    Compiling icu_normalizer_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:43.4155216Z    Compiling icu_properties_data v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:43.4184743Z    Compiling ring v0.17.14
+build	Build and package Maven repository	2026-12-16T09:54:43.5128051Z    Compiling zeroize v1.9.1
+build	Build and package Maven repository	2026-12-16T09:54:43.6154993Z    Compiling percent-encoding v2.3.2
+build	Build and package Maven repository	2026-12-16T09:54:43.6155534Z    Compiling rustls-pki-types v1.15.1
+build	Build and package Maven repository	2026-12-16T09:54:43.8135022Z    Compiling http-body v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:43.9135185Z    Compiling getrandom v0.2.17
+build	Build and package Maven repository	2026-12-16T09:54:44.0145052Z    Compiling tracing-core v0.1.36
+build	Build and package Maven repository	2026-12-16T09:54:44.0174562Z    Compiling futures-sink v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:44.0204354Z    Compiling futures-task v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:44.1128547Z    Compiling equivalent v1.0.3
+build	Build and package Maven repository	2026-12-16T09:54:44.1130303Z    Compiling untrusted v0.9.0
+build	Build and package Maven repository	2026-12-16T09:54:44.2134954Z    Compiling hashbrown v0.17.1
+build	Build and package Maven repository	2026-12-16T09:54:44.4128173Z    Compiling tracing v0.1.44
+build	Build and package Maven repository	2026-12-16T09:54:44.5128020Z    Compiling httparse v1.10.1
+build	Build and package Maven repository	2026-12-16T09:54:44.5141848Z    Compiling indexmap v2.14.2
+build	Build and package Maven repository	2026-12-16T09:54:44.6132414Z    Compiling futures-util v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:44.9143660Z    Compiling serde_core v1.0.229
+build	Build and package Maven repository	2026-12-16T09:54:45.0144834Z    Compiling icu_normalizer v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:45.5135245Z    Compiling tokio-util v0.7.20
+build	Build and package Maven repository	2026-12-16T09:54:46.0135082Z    Compiling icu_properties v2.3.0
+build	Build and package Maven repository	2026-12-16T09:54:46.0144645Z    Compiling atomic-waker v1.1.2
+build	Build and package Maven repository	2026-12-16T09:54:46.0174465Z    Compiling tower-service v0.3.3
+build	Build and package Maven repository	2026-12-16T09:54:46.1145002Z    Compiling fnv v1.0.7
+build	Build and package Maven repository	2026-12-16T09:54:46.1145757Z    Compiling try-lock v0.2.5
+build	Build and package Maven repository	2026-12-16T09:54:46.1174560Z    Compiling want v0.3.2
+build	Build and package Maven repository	2026-12-16T09:54:46.2144988Z    Compiling rustls v0.23.46
+build	Build and package Maven repository	2026-12-16T09:54:46.2174616Z    Compiling h2 v0.4.20
+build	Build and package Maven repository	2026-12-16T09:54:46.7145041Z    Compiling idna_adapter v1.2.2
+build	Build and package Maven repository	2026-12-16T09:54:46.8144852Z    Compiling rustls-webpki v0.103.16
+build	Build and package Maven repository	2026-12-16T09:54:47.5127773Z    Compiling form_urlencoded v1.2.2
+build	Build and package Maven repository	2026-12-16T09:54:47.5195187Z    Compiling futures-channel v0.3.34
+build	Build and package Maven repository	2026-12-16T09:54:47.6127774Z    Compiling httpdate v1.0.3
+build	Build and package Maven repository	2026-12-16T09:54:47.8134790Z    Compiling subtle v2.6.1
+build	Build and package Maven repository	2026-12-16T09:54:47.8164541Z    Compiling serde v1.0.229
+build	Build and package Maven repository	2026-12-16T09:54:47.8194467Z    Compiling idna v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:48.4127709Z    Compiling hyper v1.12.0
+build	Build and package Maven repository	2026-12-16T09:54:48.6134995Z    Compiling sync_wrapper v1.0.2
+build	Build and package Maven repository	2026-12-16T09:54:48.6154503Z    Compiling base64 v0.23.1
+build	Build and package Maven repository	2026-12-16T09:54:48.9154904Z    Compiling tower-layer v0.3.3
+build	Build and package Maven repository	2026-12-16T09:54:49.0134071Z    Compiling memchr v2.8.3
+build	Build and package Maven repository	2026-12-16T09:54:49.3128000Z    Compiling ipnet v2.12.2
+build	Build and package Maven repository	2026-12-16T09:54:49.5130085Z    Compiling zmij v1.0.23
+build	Build and package Maven repository	2026-12-16T09:54:49.5154376Z    Compiling hyper-util v0.1.21
+build	Build and package Maven repository	2026-12-16T09:54:49.8134951Z    Compiling tower v0.5.3
+build	Build and package Maven repository	2026-12-16T09:54:50.0128489Z    Compiling thiserror v1.0.69
+build	Build and package Maven repository	2026-12-16T09:54:50.1144770Z    Compiling jni-sys v0.3.1
+build	Build and package Maven repository	2026-12-16T09:54:50.1174452Z    Compiling jni-sys v0.4.1
+build	Build and package Maven repository	2026-12-16T09:54:50.2135074Z    Compiling tokio-rustls v0.26.6
+build	Build and package Maven repository	2026-12-16T09:54:50.4139834Z    Compiling url v2.5.8
+build	Build and package Maven repository	2026-12-16T09:54:50.4164704Z    Compiling webpki-roots v1.0.11
+build	Build and package Maven repository	2026-12-16T09:54:50.5127962Z    Compiling ryu v1.0.23
+build	Build and package Maven repository	2026-12-16T09:54:50.6128281Z    Compiling bitflags v2.13.2
+build	Build and package Maven repository	2026-12-16T09:54:50.7143838Z    Compiling log v0.4.34
+build	Build and package Maven repository	2026-12-16T09:54:50.7144641Z    Compiling tower-http v0.6.11
+build	Build and package Maven repository	2026-12-16T09:54:50.8128051Z    Compiling serde_urlencoded v0.7.1
+build	Build and package Maven repository	2026-12-16T09:54:50.9135002Z    Compiling serde_json v1.0.151
+build	Build and package Maven repository	2026-12-16T09:54:51.0130182Z    Compiling hyper-rustls v0.27.10
+build	Build and package Maven repository	2026-12-16T09:54:51.2128093Z    Compiling combine v4.6.8
+build	Build and package Maven repository	2026-12-16T09:54:51.2154738Z    Compiling http-body-util v0.1.5
+build	Build and package Maven repository	2026-12-16T09:54:51.3134968Z    Compiling cesu8 v1.1.0
+build	Build and package Maven repository	2026-12-16T09:54:51.4154735Z    Compiling base64 v0.22.1
+build	Build and package Maven repository	2026-12-16T09:54:51.6154971Z    Compiling reqwest v0.12.28
+build	Build and package Maven repository	2026-12-16T09:54:53.9128019Z    Compiling jni v0.21.1
+build	Build and package Maven repository	2026-12-16T09:54:55.3128102Z    Compiling loopback_http_proxy v0.1.1 (/home/runner/work/local-proxy-server/local-proxy-server/src/main/rust)
+build	Build and package Maven repository	2026-12-16T09:55:06.1127195Z     Finished `release` profile [optimized] target(s) in 24.48s
+build	Build and package Maven repository	2026-12-16T09:55:06.1127707Z      Copying libraries to /home/runner/work/local-proxy-server/local-proxy-server/build/generated/proxyJni
+build	Build and package Maven repository	2026-12-16T09:55:06.2128329Z 
+build	Build and package Maven repository	2026-12-16T09:55:06.2139259Z > Task :preBuild
+build	Build and package Maven repository	2026-12-16T09:55:06.2139926Z > Task :preReleaseBuild
+build	Build and package Maven repository	2026-12-16T09:55:06.3128816Z > Task :mergeReleaseJniLibFolders
+build	Build and package Maven repository	2026-12-16T09:55:06.3134223Z > Task :generateReleaseResValues
+build	Build and package Maven repository	2026-12-16T09:55:06.3134937Z > Task :extractDeepLinksForAarRelease
+build	Build and package Maven repository	2026-12-16T09:55:06.3135556Z > Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+build	Build and package Maven repository	2026-12-16T09:55:06.3136086Z > Task :generateReleaseResources
+build	Build and package Maven repository	2026-12-16T09:55:06.3139513Z > Task :mergeReleaseNativeLibs
+build	Build and package Maven repository	2026-12-16T09:55:06.3140009Z > Task :packageReleaseResources
+build	Build and package Maven repository	2026-12-16T09:55:06.4128182Z > Task :stripReleaseDebugSymbols
+build	Build and package Maven repository	2026-12-16T09:55:06.7138603Z > Task :mergeReleaseShaders
+build	Build and package Maven repository	2026-12-16T09:55:06.7166832Z > Task :compileReleaseShaders NO-SOURCE
+build	Build and package Maven repository	2026-12-16T09:55:06.7194248Z > Task :generateReleaseAssets UP-TO-DATE
+build	Build and package Maven repository	2026-12-16T09:55:06.7218215Z > Task :copyReleaseJniLibsProjectAndLocalJars
+build	Build and package Maven repository	2026-12-16T09:55:06.7244223Z > Task :mergeReleaseAssets
+build	Build and package Maven repository	2026-12-16T09:55:06.7268819Z > Task :parseReleaseLocalResources
+build	Build and package Maven repository	2026-12-16T09:55:06.7294152Z > Task :javaPreCompileRelease
+build	Build and package Maven repository	2026-12-16T09:55:06.7294489Z > Task :prepareLintJarForPublish
+build	Build and package Maven repository	2026-12-16T09:55:06.8128628Z > Task :prepareReleaseArtProfile
+build	Build and package Maven repository	2026-12-16T09:55:06.8129550Z > Task :generateReleaseRFile
+build	Build and package Maven repository	2026-12-16T09:55:06.8129947Z > Task :writeReleaseAarMetadata
+build	Build and package Maven repository	2026-12-16T09:55:06.9128559Z > Task :processReleaseManifest
+build	Build and package Maven repository	2026-12-16T09:55:10.5129749Z > Task :mapReleaseSourceSetPaths
+build	Build and package Maven repository	2026-12-16T09:55:10.6136576Z > Task :mergeReleaseResources
+build	Build and package Maven repository	2026-12-16T09:55:10.9144751Z > Task :sourceReleaseJar
+build	Build and package Maven repository	2026-12-16T09:55:11.0144933Z > Task :generatePomFileForReleasePublication
+build	Build and package Maven repository	2026-12-16T09:55:11.0145431Z > Task :verifyReleaseResources
+build	Build and package Maven repository	2026-12-16T09:55:13.6127853Z > Task :compileReleaseKotlin
+build	Build and package Maven repository	2026-12-16T09:55:17.3128153Z > Task :extractReleaseAnnotations
+build	Build and package Maven repository	2026-12-16T09:55:17.3128707Z > Task :compileReleaseJavaWithJavac NO-SOURCE
+build	Build and package Maven repository	2026-12-16T09:55:17.3130455Z > Task :mergeReleaseGeneratedProguardFiles
+build	Build and package Maven repository	2026-12-16T09:55:17.3140478Z > Task :mergeReleaseConsumerProguardFiles
+build	Build and package Maven repository	2026-12-16T09:55:17.3140904Z > Task :processReleaseJavaRes
+build	Build and package Maven repository	2026-12-16T09:55:17.4127824Z > Task :mergeReleaseJavaResource
+build	Build and package Maven repository	2026-12-16T09:55:17.4128182Z > Task :syncReleaseLibJars
+build	Build and package Maven repository	2026-12-16T09:55:17.7128097Z > Task :bundleReleaseAar
+build	Build and package Maven repository	2026-12-16T09:55:17.7128802Z > Task :assembleRelease
+build	Build and package Maven repository	2026-12-16T09:55:17.7129337Z > Task :generateMetadataFileForReleasePublication
+build	Build and package Maven repository	2026-12-16T09:55:17.8129296Z > Task :publishReleasePublicationToReleaseBundleRepository
+build	Build and package Maven repository	2026-12-16T09:55:17.8155544Z gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1797414764105.json
+build	Build and package Maven repository	2026-12-16T09:55:17.8184525Z 
+build	Build and package Maven repository	2026-12-16T09:55:17.8202128Z BUILD SUCCESSFUL in 2m 38s
+build	Build and package Maven repository	2026-12-16T09:55:17.8202531Z 33 actionable tasks: 33 executed
+build	Run actions/upload-artifact@v4	﻿2026-12-16T09:55:18.2423325Z ##[group]Run actions/upload-artifact@v4
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2423504Z with:
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2423617Z   name: local-proxy-server
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2423985Z   path: build/local-proxy-server-maven.zip
+build	Run actions/upload-artifact@v4	build/outputs/aar/*-release.aar
+build	Run actions/upload-artifact@v4	
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2424203Z   if-no-files-found: warn
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2424334Z   compression-level: 6
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2424451Z   overwrite: false
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2424570Z   include-hidden-files: false
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2424699Z env:
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2424860Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2425264Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2425477Z   ANDROID_HOME: /usr/local/lib/android/sdk
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2425638Z   ANDROID_SDK_ROOT: /usr/local/lib/android/sdk
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2425807Z   GRADLE_ACTION_ID: gradle/actions/setup-gradle
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2425972Z   GRADLE_USER_HOME: /home/runner/.gradle
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2426128Z   GRADLE_BUILD_ACTION_SETUP_COMPLETED: true
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2426309Z   GRADLE_BUILD_ACTION_CACHE_RESTORED: true
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2426545Z   DEVELOCITY_INJECTION_INIT_SCRIPT_NAME: gradle-actions.inject-develocity.init.gradle
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2426792Z   DEVELOCITY_INJECTION_CUSTOM_VALUE: gradle-actions
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2426961Z   GITHUB_DEPENDENCY_GRAPH_ENABLED: false
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.2427100Z ##[endgroup]
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3523958Z (node:9268) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3524512Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3570333Z Multiple search paths detected. Calculating the least common ancestor of all paths
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3575724Z The least common ancestor is /home/runner/work/local-proxy-server/local-proxy-server/build. This will be the root directory of the artifact
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3576237Z With the provided path, there will be 2 files uploaded
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3576788Z Artifact name is valid!
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.3577059Z Root directory input is valid!
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.7781856Z Beginning upload of artifact content to blob storage
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:18.9638194Z (node:9268) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:19.8868807Z Uploaded bytes 8388608
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.0102939Z Uploaded bytes 8944498
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.0805843Z Finished uploading artifact content to blob storage!
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.0806554Z SHA256 digest of uploaded artifact zip is 65af98d5384c53f54553568e0611722d6dd9f6e135565ca170e355b2ca77cb82
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.0807388Z Finalizing artifact upload
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.4936078Z Artifact local-proxy-server.zip successfully finalized. Artifact ID 16983643471
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.4936691Z Artifact local-proxy-server has been successfully uploaded! Final size is 8944498 bytes. Artifact ID is 16983643471
+build	Run actions/upload-artifact@v4	2026-12-16T09:55:20.4941722Z Artifact download URL: https://github.com/Craftynor-Studio/local-proxy-server/actions/runs/49768393347/artifacts/16983643471
+build	Post Run gradle/actions/setup-gradle@v4	﻿2026-12-16T09:55:20.5160664Z Post job cleanup.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:20.6765080Z In post-action step
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:20.6771982Z ##[group]Stopping Gradle daemons
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:20.6772709Z Stopping Gradle daemons for /home/runner/.gradle/wrapper/dists/gradle-8.13-bin/5xuhj0ry160q40clulazy9h7d/gradle-8.13
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:20.6782793Z [command]/home/runner/.gradle/wrapper/dists/gradle-8.13-bin/5xuhj0ry160q40clulazy9h7d/gradle-8.13/bin/gradle --stop
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.1966282Z Stopping Daemon(s)
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.1967008Z 1 Daemon stopped
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.2126810Z ##[endgroup]
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.2147820Z ##[group]Provision Gradle >= 8.13
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.7774721Z Gradle version 9.9.3 is available at /usr/bin/gradle and >= 8.13. Not installing.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.7775318Z ##[endgroup]
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.7777162Z ##[group]Executing Gradle to clean up caches
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.7777604Z Cleaning up caches last used before 1797414758981
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:21.7779616Z [command]/usr/bin/gradle -g /home/runner/.gradle -I init.gradle --info --no-daemon --no-scan --build-cache -DGITHUB_DEPENDENCY_GRAPH_ENABLED=false -DGRADLE_ACTIONS_SKIP_BUILD_RESULT_CAPTURE=true noop
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.0559250Z Initialized native services in: /home/runner/.gradle/native
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.0579529Z Initialized jansi services in: /home/runner/.gradle/native
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.1835031Z The current JVM process isn't compatible with build requirement. The maximum heap size is insufficient.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.1835344Z 
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.3849281Z To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.9.3/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.3859039Z Starting process 'Gradle build daemon'. Working directory: /home/runner/.gradle/daemon/9.9.3 Command: /usr/lib/jvm/temurin-17-jdk-amd64/bin/java --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED -XX:MaxMetaspaceSize=384m -XX:+HeapDumpOnOutOfMemoryError -Xms256m -Xmx512m -Dfile.encoding=UTF-8 -Duser.country -Duser.language=en -Duser.variant -cp /usr/share/gradle-9.9.3/lib/gradle-daemon-main-9.9.3.jar -javaagent:/usr/share/gradle-9.9.3/lib/agents/gradle-instrumentation-agent-9.9.3.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.9.3
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:22.3861303Z Successfully started process 'Gradle build daemon'
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:25.0835194Z An attempt to start the daemon took 2.742 secs.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:25.1835913Z The client will now receive all logging from the daemon (pid: 9408). The daemon log file: /home/runner/.gradle/daemon/9.9.3/daemon-9408.out.log
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:25.1840346Z Daemon will be stopped at the end of the build 
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:25.8828740Z Using 4 worker leases.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:25.9829972Z Operational build model parameters: {cachingModelBuilding=false, configurationCache=false, configurationCacheDisabledReason=null, configurationCacheParallelLoad=false, configurationCacheParallelStore=false, configureOnDemand=false, invalidateCoupledProjects=false, isolatedProjects=false, isolatedProjectsDiagnostics=false, isolatedProjectsDangerouslyIgnoreProblems=false, modelAsProjectDependency=false, modelBuilding=false, parallelModelBuilding=false, parallelProjectConfiguration=false, parallelProjectExecution=false, vintage=true}
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:26.5859414Z Received JVM installation metadata from '/usr/lib/jvm/temurin-17-jdk-amd64': {JAVA_HOME=/usr/lib/jvm/temurin-17-jdk-amd64, JAVA_VERSION=17.0.21.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=17.0.21.1+2, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=17.0.21.1+2, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:26.8841000Z Watching the file system is configured to be enabled if available
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:26.8842791Z Now considering [/home/runner/work/_temp/dummy-cleanup-project] as hierarchies to watch
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:26.8843505Z File system watching is active
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:27.3829459Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:27.3829855Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:27.3830015Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:27.4829411Z Compiling initialization script '/home/runner/work/_temp/dummy-cleanup-project/init.gradle' using SubsetScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.0834450Z Caching disabled for Groovy DSL script compilation (init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.0853533Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.0853992Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.0854625Z Compiling initialization script '/home/runner/work/_temp/dummy-cleanup-project/init.gradle' using BuildScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.4834953Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.4838737Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.4850390Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.4851100Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.build-result-capture.init.gradle' using SubsetScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.7835179Z Caching disabled for Groovy DSL script compilation (init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.7864478Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.7874631Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:28.7875473Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.build-result-capture.init.gradle' using BuildScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0838104Z gradle/actions: Not capturing build results
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0839105Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0839661Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0840021Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0840881Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.github-dependency-graph.init.gradle' using SubsetScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0841764Z Caching disabled for Groovy DSL script compilation (init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0842252Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0842616Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.0843407Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.github-dependency-graph.init.gradle' using BuildScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.1831105Z Caching disabled for Groovy DSL script compilation (cp_init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.1831839Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.1846343Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.1847197Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.inject-develocity.init.gradle' using SubsetScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.6831029Z Caching disabled for Groovy DSL script compilation (init) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.6884703Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.6894345Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.6914537Z Compiling initialization script '/home/runner/.gradle/init.d/gradle-actions.inject-develocity.init.gradle' using BuildScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8845235Z Starting Build
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8854906Z Caching disabled for Groovy DSL script compilation (cp_settings) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8855442Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8855822Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8856505Z Compiling settings file '/home/runner/work/_temp/dummy-cleanup-project/settings.gradle' using SubsetScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8857268Z Caching disabled for Groovy DSL script compilation (settings) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8857733Z   Build cache is disabled
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8858068Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.8859261Z Compiling settings file '/home/runner/work/_temp/dummy-cleanup-project/settings.gradle' using BuildScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.9829550Z Settings evaluated using settings file '/home/runner/work/_temp/dummy-cleanup-project/settings.gradle'.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:29.9831095Z Using local directory build cache for the root build (location = /home/runner/.gradle/caches/build-cache-1, remove unused entries = older than 2026-12-16 09:52:38 UTC).
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.0846968Z Projects loaded. Root project using build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle'.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.0848393Z Included projects: [root project 'dummy-cleanup-project']
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2829705Z 
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2888535Z > Configure project :
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2889378Z Evaluating root project 'dummy-cleanup-project' using build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle'.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2890081Z Caching disabled for Groovy DSL script compilation (cp_proj) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2890523Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2915145Z Compiling build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle' using SubsetScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2944593Z Caching disabled for Groovy DSL script compilation (proj) because:
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2957454Z   Not worth caching.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2958311Z Compiling build file '/home/runner/work/_temp/dummy-cleanup-project/build.gradle' using BuildScriptTransformer.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2959056Z All projects evaluated.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2959422Z Task name matched 'noop'
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.2959827Z Selected primary task 'noop' from project :
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3830560Z Tasks to be executed: [task ':noop']
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3844161Z Tasks that were excluded: []
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3845178Z Resolve mutations for :noop (Thread[Execution worker Thread 2,5,main]) started.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3845854Z :noop (Thread[included builds,5,main]) started.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3847030Z 
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3851210Z > Task :noop UP-TO-DATE
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3853945Z Skipping task ':noop' as it has no actions.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3854731Z 
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3855852Z BUILD SUCCESSFUL in 8s
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.3856855Z Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.3/userguide/configuration_cache_enabling.html
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4855426Z jars (/home/runner/.gradle/caches/jars-9) cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4858304Z jars (/home/runner/.gradle/caches/jars-9) removing files not accessed on or after Wed Dec 16 09:52:38 UTC 2026.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4859161Z jars (/home/runner/.gradle/caches/jars-9) cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4859804Z jars (/home/runner/.gradle/caches/jars-9) cleaned up in 0.005 secs.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4860493Z artifact cache (/home/runner/.gradle/caches/modules-2) cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4861479Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/resources-2.1] cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4862808Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/resources-2.1] removing files not accessed on or after Wed Dec 16 09:52:38 UTC 2026.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4864327Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/resources-2.1] cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4865460Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/files-2.1] cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4866746Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/files-2.1] removing files not accessed on or after Wed Dec 16 09:52:38 UTC 2026.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4867947Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/files-2.1] cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4869538Z artifact cache (/home/runner/.gradle/caches/modules-2) [subdir: /home/runner/.gradle/caches/modules-2/metadata-2.107] cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4870456Z artifact cache (/home/runner/.gradle/caches/modules-2) cleanup deleted 0 files/directories.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.4871170Z artifact cache (/home/runner/.gradle/caches/modules-2) cleaned up in 0.057 secs.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.6075470Z ##[endgroup]
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.6075919Z ##[group]Caching Gradle state
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.6533885Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:30.6568435Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.1307039Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.1363843Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.1561094Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.2689481Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.2999222Z Failed to save cache entry with path '/home/runner/.gradle/wrapper/dists/gradle-8.13-bin/5xuhj0ry160q40clulazy9h7d' and key: gradle-wrapper-zips-v1-2404ef08b03d28a6a12a9811a47b570f: ReserveCacheError: Unable to reserve cache with key gradle-wrapper-zips-v1-2404ef08b03d28a6a12a9811a47b570f, another job may be creating this cache.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.3759173Z Failed to save cache entry with path '/home/runner/.gradle/caches/8.13/generated-gradle-jars/gradle-api-8.13.jar' and key: gradle-generated-gradle-jars-v1-697f81ec8d80712ce7da03f513960371: ReserveCacheError: Unable to reserve cache with key gradle-generated-gradle-jars-v1-697f81ec8d80712ce7da03f513960371, another job may be creating this cache.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.5161118Z Failed to save cache entry with path '/home/runner/.gradle/caches/*/kotlin-dsl/accessors/*/,/home/runner/.gradle/caches/*/kotlin-dsl/scripts/*/' and key: gradle-kotlin-dsl-v1-9b5703ee8a1e8ea9f194cb4db45d28fb: ReserveCacheError: Unable to reserve cache with key gradle-kotlin-dsl-v1-9b5703ee8a1e8ea9f194cb4db45d28fb, another job may be creating this cache.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:31.7704051Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.0334915Z Sent 121972 of 121972 (100.0%), 0.2 MBs/sec
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.0694909Z Failed to save cache entry with path '/home/runner/.gradle/caches/modules-*/files-*/*/*/*/*' and key: gradle-dependencies-v1-f6c5711efdb394a7cf149bcfba126d57: ReserveCacheError: Unable to reserve cache with key gradle-dependencies-v1-f6c5711efdb394a7cf149bcfba126d57, another job may be creating this cache.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.2144996Z Sent 193575 of 193575 (100.0%), 0.3 MBs/sec
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.3991452Z Saved cache entry with key gradle-instrumented-jars-v1-a6121be2bb76777e0c78e593f708b395 from /home/runner/.gradle/caches/jars-*/*/ in 1286ms
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.4559716Z Failed to save cache entry with path '/home/runner/.gradle/caches/transforms-4/*/,/home/runner/.gradle/caches/*/transforms/*/' and key: gradle-transforms-v1-5d929bd6a195f42dc7f6e52df78fd849: ReserveCacheError: Unable to reserve cache with key gradle-transforms-v1-5d929bd6a195f42dc7f6e52df78fd849, another job may be creating this cache.
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.9409752Z Saved cache entry with key gradle-groovy-dsl-v1-b33a1c3a914ab32d61ac56e70217188f from /home/runner/.gradle/caches/*/groovy-dsl/*/ in 1806ms
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:32.9719590Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/local-proxy-server/local-proxy-server --files-from manifest.txt --use-compress-program zstdmt
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:33.7771087Z Sent 323378 of 323378 (100.0%), 0.6 MBs/sec
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:34.0534721Z Saved cache entry with key gradle-home-v1|Linux-X64|build[8da537b3756737e8f6dbe10587dfadca]-b0853c24fdfc3036a5e61c4b5f146075393113c3 from /home/runner/.gradle/caches,/home/runner/.gradle/notifications,/home/runner/.gradle/.setup-gradle in 1090ms
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:34.0535435Z ##[endgroup]
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:34.0540345Z Generating Job Summary
+build	Post Run gradle/actions/setup-gradle@v4	2026-12-16T09:55:34.0548695Z Completed post-action step
+build	Post Run actions/setup-java@v4	﻿2026-12-16T09:55:34.0750826Z Post job cleanup.
+build	Post Run actions/setup-java@v4	2026-12-16T09:55:34.1685412Z (node:9527) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Post Run actions/setup-java@v4	2026-12-16T09:55:34.1685931Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Post Run actions/checkout@v4	﻿2026-12-16T09:55:34.1876315Z Post job cleanup.
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2504676Z [command]/usr/bin/git version
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2531581Z git version 2.56.1
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2556916Z Temporarily overriding HOME='/home/runner/work/_temp/5124f5e7-6bc6-4396-8480-49aa642f25a3' before making global git config changes
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2557732Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2561076Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/local-proxy-server/local-proxy-server
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2599820Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2634199Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.2997403Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.3033054Z http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.3044753Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.3087182Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.3344998Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@v4	2026-12-16T09:55:34.3374278Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	﻿2026-12-16T09:55:34.3723284Z Cleaning up orphan processes
+build	Complete job	2026-12-16T09:55:34.3962762Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4, actions/upload-artifact@v4, android-actions/setup-android@v3, gradle/actions/setup-gradle@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

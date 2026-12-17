@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "version": "0.1.1",
+  "revision": "b0853c24fdfc3036a5e61c4b5f146075393113c3",
+  "nativeTests": {
+    "scope": "Generic Rust tests, including real loopback HTTP access/lifecycle and encoded-header validation",
+    "ci": "https://github.com/Craftynor-Studio/local-proxy-server/actions/runs/49768393347",
+    "status": "passed",
+    "count": 5,
+    "localWindowsAttempt": "Blocked by missing MSVC link.exe; Linux CI completed the same locked suite successfully."
+  },
+  "releaseBuild": {
+    "status": "passed",
+    "abis": ["armeabi-v7a", "arm64-v8a", "x86", "x86_64"],
+    "outputs": ["AAR", "Maven bundle"],
+    "scope": "Local all-ABI release build and CI all-ABI packaging. Published AAR and Maven bundle digests match GitHub asset metadata; see v0.1.1-published.json."
+  }
+}

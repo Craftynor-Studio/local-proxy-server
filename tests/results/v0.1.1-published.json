@@ -1,0 +1,24 @@
+{
+  "ci": "https://github.com/Craftynor-Studio/local-proxy-server/actions/runs/49769334271",
+  "artifacts": [
+    {
+      "sha256": "900051c4d2265366d467b8a0428f0c007766baf573fd3b3ffd4f1620a6abb2da",
+      "name": "local-proxy-server-release.aar"
+    },
+    {
+      "sha256": "c317d11d6f3660c7a5f2a928691dee15176b0f599da63e1547a4f0c0b8c7cf81",
+      "name": "local-proxy-server-maven.zip"
+    }
+  ],
+  "aarAbis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86",
+    "x86_64"
+  ],
+  "date": "2026-12-16T15:32:23.1194588+05:30",
+  "revision": "b0853c24fdfc3036a5e61c4b5f146075393113c3",
+  "version": "0.1.1",
+  "githubAssetDigestsMatched": true,
+  "release": "https://github.com/Craftynor-Studio/local-proxy-server/releases/tag/v0.1.1"
+}
