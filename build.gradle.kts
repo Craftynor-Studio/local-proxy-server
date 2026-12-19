@@ -8,7 +8,7 @@ plugins {
 }
 
 group = "io.github.craftynor"
-version = providers.gradleProperty("releaseVersion").getOrElse("0.1.1")
+version = providers.gradleProperty("releaseVersion").getOrElse("1.0.0")
 
 android {
     namespace = "io.github.craftynor.loopbackproxy"

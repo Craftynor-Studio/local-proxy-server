@@ -28,7 +28,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
       - name: Build and package Maven repository
         run: |
-          version=0.1.1
+          version=1.0.0
           if [[ "$GITHUB_REF_TYPE" == tag ]]; then version="${GITHUB_REF_NAME#v}"; fi
           bash gradlew assembleRelease publishReleasePublicationToReleaseBundleRepository -PreleaseVersion="$version"
           (cd build/maven && zip -qr ../local-proxy-server-maven.zip .)

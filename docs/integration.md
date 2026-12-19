@@ -15,7 +15,7 @@ ivy("https://github.com/Craftynor-Studio/local-proxy-server/releases/download") 
 Add the dependency in the Android module:
 
 ```kotlin
-implementation("io.github.craftynor:local-proxy-server:0.1.1") {
+implementation("io.github.craftynor:local-proxy-server:1.0.0") {
     artifact { type = "aar" }
 }
 ```
@@ -50,6 +50,6 @@ Cookie forwarding is optional. When the host supplies a `CookieProvider`, the ca
 
 ## Explicit upstream headers
 
-Version 0.1.1 advertises `Configuration.requestHeaders = "percent-json-v1"`. The host can include that capability in HTTP discovery. A consumer sends `X-Loopback-Request-Headers` (or its configured namespace) with `encodeURIComponent(JSON.stringify(headers))`. The server decodes and applies the string-valued headers after validating the existing outer Origin/token. This supports consumer-selected User-Agent, Origin and Referer without browser rewriting.
+Versions 0.1.1 and later advertise `Configuration.requestHeaders = "percent-json-v1"`. The host can include that capability in HTTP discovery. A consumer sends `X-Loopback-Request-Headers` (or its configured namespace) with `encodeURIComponent(JSON.stringify(headers))`. The server decodes and applies the string-valued headers after validating the existing outer Origin/token. This supports consumer-selected User-Agent, Origin and Referer without browser rewriting.
 
 Metadata is limited to 16 KiB and 64 fields. Cookie, Host, framing, proxy-control and other transport-only fields are rejected. Existing cookies, address checks, redirect handling and limits keep their established behavior. Hosts must advertise this capability only when using this updated library; the previously published 0.1.0 AAR does not decode it.
